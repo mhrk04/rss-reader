@@ -19294,6 +19294,214 @@
       "siteUrl": "https://thehackernews.com",
       "articles": [
         {
+          "id": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system.\n\n\"A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at",
+          "link": "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+          "publishedOn": "2026-12-01T16:50:26.000Z",
+          "wordCount": null,
+          "title": "WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dE-AjuGs-UdwHKDhcCN7o_SgBGCEy9ikVpRu5SrzuOGUgL4nYFRrPjG4bk1UBufl9i-q5Kev7GQxxPncBGZQyrfFY9t3rHc0DiwZdOV9sayWT9H2GMJd3hAQKpBntSCCODa1BnC4atW8G50quVj7VYiI98iwyzDVrj2KP5xDzlQZO2Y83_Pw-ByypaTd/s1600/whatsapp-ios-exploit.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday.\n\nThe 18-year-old bug, tracked as CVE-2026-97631, allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab",
+          "link": "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+          "publishedOn": "2026-12-01T16:31:45.000Z",
+          "wordCount": null,
+          "title": "Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhayhBPUoGoNXbnUtL3rWKAyN3DzPoNzA3cPWdGNJjmUsvq5i6il1wlM93UM3NxcsKav5XwRx3ci1nPHRonAs8dN2q05dgclyd9TCL_DHrEmdEeAkPZiMmuI2JdpcH7DOhHwXkwe97yIHmeB0U7Q4Df7QZEiBpEEVDSYkU9if6N2GaTNabSXWLr3bLsMl8/s1600/uefi.png"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A flaw in Docker Sandboxes, which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach.\n\nAfter one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs",
+          "link": "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+          "publishedOn": "2026-12-01T15:40:23.000Z",
+          "wordCount": null,
+          "title": "Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPzdvVOdLgMkzNrI24pZZ6afE1wDuq7x4HyWxygGBJtS4GcL6Bb3z1RtvDdrFyfRRLbCUh4SveQeZ6Q8bF06-AS9PrKpLRZtaOe0d3E5xuqkuVhu6dEzxMwHSOkDD4C3L8MjBbqzTqaERg5AFdh7ZZYRZowJGMEvxVuQvG5OQibyW3W0I-ROJ5CCU1btc/s1600/docker-api.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Attackers have flooded Hugging Face and GitHub with thousands of fake game-cheat pages that steer users toward malware, and the one payload recovered so far is a Windows program built to steal browser passwords, cookies, and gaming sessions.\n\nSoftware supply chain security company JFrog said today it identified 3,501 Hugging Face Spaces, the AI platform's hosted app pages, linked to 1,559",
+          "link": "https://thehackernews.com/2026/12/hackers-flood-hugging-face-and-github.html",
+          "publishedOn": "2026-12-01T12:36:27.000Z",
+          "wordCount": null,
+          "title": "Hackers Flood Hugging Face and GitHub With 5,000+ Fake Game Cheat Malware Lures",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5hSqO-gBKfO7KCmp4i33pQvmhaceN8D3w_jEj9K9QEwkfYmgBBcPf2PXpQgFTT6zwi1voex8hyphenhyphenMbm3mBRFG7BcXTPnrOFlDEvXgx_p80tja-oMxnkJ8Rt4zUJoex5NWCjiF-SQL4OzLHigDMLvK0X0-l_aKUXIdTSYY9hUas4VlKCfWhT_0sG7pledzY/s1600/hugging.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Growth is a double-edged sword in the MSSP business. Every new customer brings recurring revenue but also more alerts, investigations, reporting obligations, and operational expenses.\n\nSecurity leaders face a difficult balancing act: maintaining high detection standards, meeting SLAs, retaining skilled analysts, and protecting profit margins in an increasingly competitive market.\n\nHiring more",
+          "link": "https://thehackernews.com/2026/12/3-winning-moves-to-grow-mssp-profits.html",
+          "publishedOn": "2026-12-01T11:33:30.000Z",
+          "wordCount": null,
+          "title": "3 Winning Moves to Grow MSSP Profits and Keep SOC Costs Under Control",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxLKM9-RBAw7RYlUKnqoAlUaE02cVNjJabcPY42hCqjk52o4DPwc5mCqOgvyJUkFRCbU338fN0ZQBWxjI-gpALU2RhTsmcLzU2lsEA1ylkD-6chVr5glbX4tWzRq-uay6xPXNXv1_BTKxDQ7fHmOIBHFEWP75UW1AOKMyOeNGiGZ_My_U1D5zvfWSc4QU/s1600/anyrun-1.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "ARTEX, the autonomous AI penetration-testing tool that criminals have used this year to break into banks and other organizations worldwide, can be compromised by the systems it is sent to attack.\n\nIn controlled lab tests published late last week, two security teams separately got it to run code they planted on the systems it was told to scan.\n\nIn the tested setup, that code ran as root inside",
+          "link": "https://thehackernews.com/2026/12/artex-ai-hacking-tool-used-by.html",
+          "publishedOn": "2026-12-01T10:23:27.000Z",
+          "wordCount": null,
+          "title": "ARTEX AI Hacking Tool Used by Cybercriminals Can Be Hacked by Its Own Targets",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjN_urwdbxqV-1RhGhmVH7RVLv9pbm4Pi982H_tSh2Ed-D2dS5Rn5QwQ65IQeePnRbPFQk_BGnYx5owWA24X22dbhFta5gSnkaZhgkijBCwGazxhxXZMFc8LZeHI-LyGGYw89XKZyfnzZBsesVjhh9ZESlt_CWe_BdwrcE7VQZR2YLfIcxfYqDwLz1SAHQ/s1600/ARTEX.gif"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Members of Azerbaijani civil society have been the target of a campaign designed to deliver a previously undocumented Windows malware family called Protopterus.\n\nAccording to a joint investigation by Access Now's Digital Security Helpline, the University of Toronto's Citizen Lab, and Qurium's DIE Project, the malware has been distributed via spear-phishing attacks to family members and",
+          "link": "https://thehackernews.com/2026/12/new-protopterus-windows-spyware-found.html",
+          "publishedOn": "2026-12-01T09:37:01.000Z",
+          "wordCount": null,
+          "title": "New Protopterus Windows Spyware Found Targeting Families of Azerbaijani Political Prisoners",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6Zb0DTLjMqP_w2mJaVQ732mWYaIZ0WN16FKqe7LoDMfD65s9NyErrDVSv_aY-Jo_r4S8hSc05MVWdGHFSrtBv4MtODuGS6NnxpYU7WE_3sFwg2yndMGC0PrnbpxaBX_BDDJI93bg5rW1yk2L24q_hg4pRlSthDJm1C3ci5DDN9gufsgJ81UhlDriz1KF3/s1600/spyware.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A crafted USB device can make an unpatched Linux machine run an attacker's command as root, without anyone logging in, mounting a drive, or clicking anything, researchers at Drivesec showed yesterday.\n\nThe flaw, dubbed \"USB2Shell,\" is in the Linux kernel, which scans a USB storage device the moment it is plugged in, before anyone signs in. It was fixed in the kernel in September and published as",
+          "link": "https://thehackernews.com/2026/12/usb2shell-linux-kernel-flaw-lets.html",
+          "publishedOn": "2026-12-01T07:38:25.000Z",
+          "wordCount": null,
+          "title": "USB2Shell Linux Kernel Flaw Lets Malicious USB Devices Gain Root Access Without Login",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7X-zrY0bLnE_ci7Lfsf8Y9jTiEE93Ag7nVkYbpvWde1bWD7sC1uiLP9iDlqvs1WjeCHVlYdsbgNYc3AqhoD08REuJU94_B07zzV3BsAQMkFIyRlx6bMS4bcGvW199raK_CA8nskN2NLypx_lSTM4TozMof6iwNxLk8eBNY6cUSSE0V49q4e1N2aappN0/s1600/usb.png"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A breach of Canada's online system for military and strategic export permits was uncovered last Wednesday, during weeks of unauthorized activity on federal networks that the government suspects involved AI-enabled tools.\n\nGlobal Affairs Canada, the country's foreign ministry, took the system, New Export Controls Online (NEXCOL), offline and restored it on Saturday, Foreign Affairs Minister",
+          "link": "https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html",
+          "publishedOn": "2026-12-01T06:26:48.000Z",
+          "wordCount": null,
+          "title": "Hackers Breach Canada's Military Export Permit System in Suspected AI-Assisted Attack",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuqNvzyG8EMb9y8dfQ6r3_UZ4Cn4uxU49w2sxcKzTf_WNXFY83OxFd10cvvYbwfENTgADaonT0B1jQlyqBGqXAMqNB4RvPb4DyFOa76OCM1RBdwW8fc6ydL-Jn1nN4WjtmVzC_etlvN4FszJPYXNIE7apZvJ9CsGPAr2dGqTC-oVZp37h2ozVhmzX2Iy8/s1600/canada.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Threat actors are actively exploiting a newly patched critical security flaw in the WP Rocket caching plugin for WordPress.\n\nThe vulnerability, tracked as CVE-2026-125812, is rated 9.8 on the CVSS scoring system. It affects all versions of the plugin prior to version 3.24.2, which was released on November 19, 2026. According to WP Rocket's website, the premium caching plugin is used by more",
+          "link": "https://thehackernews.com/2026/12/hackers-target-critical-wp-rocket-flaw.html",
+          "publishedOn": "2026-12-01T06:20:22.000Z",
+          "wordCount": null,
+          "title": "Hackers Target Critical WP Rocket Flaw Allowing Unauthenticated Remote Code Execution",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ8Gqcc-LJKQiuJzZ0y2tjBe9-S3iARnuDjopG63cfJniLMOvn0fBJiy9g4lkDvEhFXvTHHmrzIIM_jd6lfNV4Bo8pnD6o_TYPdrioKdsXxb1raPl36nwRbdWbliVmxsTjlCW-qF-hXcokJs0xv6BV2QdsgzXJ9Ep_jDVYPJ4mVn7Um1h48yu8kxz7qF0D/s1600/wp-rocket.png"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Google on Monday said it's introducing a new granular setting that gives users more control of their data, allowing them to opt out of their data being used to train artificial intelligence (AI) models while keeping their search history enabled.\n\n\"With this update, you can keep your Search Services History on and opt out of having your future activity in Search services (including Google Search",
+          "link": "https://thehackernews.com/2026/12/google-to-let-users-stop-ai-training-on.html",
+          "publishedOn": "2026-12-01T05:27:31.000Z",
+          "wordCount": null,
+          "title": "Google to Let Users Stop AI Training on Their Data Without Losing Search History",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1600/google-ai.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiTgfdldlxH7e5aFSZvvGocVXjQEzr5bn0N67qCcuq6IIXhC7VvoleAWPVjXn65UdIH1WUx7Bo9O3LetzOXpLvUclAz1RX1gwbNCL1VOmse5FZ0COjn1Q9rgXmDx3sx3pbOzkkqjSaZTSZE1GpJrnno2ut50dGgVy21UaU-KzSL8vO6fDKvwgpzdiNq5jGt/s1600/google-ai.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added two security flaws impacting Rejetto HTTP File Server (HFS) and TYPO3 to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-61500 (CVSS v4 score: 9.3) - A use of cryptographically weak pseudo-random number generator",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-rejetto-hfs-to-target.html",
+          "publishedOn": "2026-12-01T05:10:24.000Z",
+          "wordCount": null,
+          "title": "Hackers Exploit Rejetto HFS to Target Check Point Servers as CISA Flags Two Flaws",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhduix_BoU74-W3_CAP_JZj6x8gpCgJE_PasM8nMrlWGeyS3Ocuo5QuJZdIO6LWWbAUP-kZI9rWUzBBwQefs8if9RGkKf1mrTCcKTUg403Nisnr5ro7KkqTHLkG1bqiPqGcrpx5St7lwhJ1Qg37Cd16AAOedrK33dMuwM4oIwHO6C_9ZJfXWdQqXQfmuUPf/s1600/cisa.png"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A quantum algorithm found by Anthropic's unreleased Claude models can, in theory, solve some of the math problems behind ML-KEM and ML-DSA faster than any previously known method as key sizes grow, the company said yesterday.\n\nThe two schemes are the standards meant to keep data safe from future quantum computers. An independent group of 21 cryptographers who assessed the results found no",
+          "link": "https://thehackernews.com/2026/12/anthropics-ai-discovers-new-attack-on.html",
+          "publishedOn": "2026-12-01T02:29:47.000Z",
+          "wordCount": null,
+          "title": "Claude AI Finds Quantum Attack on ML-KEM and ML-DSA Math, but It Is Far From Practical",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjM_0wvLhQvwoXi6OAlaPQ2ZAQ8yab8KxfcdC_4ZDasZ0GZoQxhbxXF1UGDZihcvavgB7n6PwDMUSs89a3ILRaGmMFPI-RuG_gEqNIOKsWtQTNjdR7tF9Lc5lXyMxuG_HBzDb5cffN1DADnDpUQlget24nPeQhNrwDRzQl9z1QFnJX0QB1wIwUUT8pbyAs/s1600/Anthropic.png"
+        },
+        {
           "id": "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
           "author": "info@thehackernews.com (The Hacker News)",
           "description": "Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior.\n\nThe demonstration, detailed by CertiK, aims to subvert the assumption that two systems loading the same weights get the same model.\n\nThe Web3 security services provider",
@@ -20716,230 +20924,6 @@
             "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpVlnQrxQ-QDawosxNpQdcPtITzUQKuYeqUtOk0gctwRhi-8P9Qi_9L72cSwkHRdGNS94HaIDHEkqeb0NTPw3mIZyFstN3ZM1FlUoMweKPNz4iTkAkxlxFSNdE92DAFlfLMFe0gTXWE78eOHROSbISVMgdmFOeVhm0SS2-1wXrNxPGknTVMGroQ0pRqYg/s1600/telegram-rce.jpg"
           },
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpVlnQrxQ-QDawosxNpQdcPtITzUQKuYeqUtOk0gctwRhi-8P9Qi_9L72cSwkHRdGNS94HaIDHEkqeb0NTPw3mIZyFstN3ZM1FlUoMweKPNz4iTkAkxlxFSNdE92DAFlfLMFe0gTXWE78eOHROSbISVMgdmFOeVhm0SS2-1wXrNxPGknTVMGroQ0pRqYg/s1600/telegram-rce.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Oracle is preparing to release security patches for 11 vulnerabilities in Java SE on Tuesday, November 17, 2026, all of which may be exploited remotely without authentication, as separate reports warn of a potentially critical remote code execution (RCE) flaw affecting OpenJDK.\n\nThe 11 vulnerabilities carry a maximum CVSS 3.1 severity score of 8.1, according to Oracle's advance security notice.",
-          "link": "https://thehackernews.com/2026/11/oracle-to-patch-11-java-flaws-today-as.html",
-          "publishedOn": "2026-11-17T15:17:36.000Z",
-          "wordCount": null,
-          "title": "Oracle to Patch 11 Java Flaws Today as Critical OpenJDK RCE (CVE-2026-114938) Report Emerges",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw1l9jYXUC-XLNjqqVjPvFicpQvkj-fwml16Gl43nsTc5TrBGGzijFoCzpxHpfninWaxrDxoCW4J6FKkgO1rPsnVFgFAcMbm9hl9YxeVO6fM4sBrs_tvUOXG8MnKPqDXRal3qNJ2VY7RzqAlj5vJzYI6xVFOxVGV7TyDliY-AIBqKm2bst1d6rCNl2qkhv/s1600/java4shell.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiw1l9jYXUC-XLNjqqVjPvFicpQvkj-fwml16Gl43nsTc5TrBGGzijFoCzpxHpfninWaxrDxoCW4J6FKkgO1rPsnVFgFAcMbm9hl9YxeVO6fM4sBrs_tvUOXG8MnKPqDXRal3qNJ2VY7RzqAlj5vJzYI6xVFOxVGV7TyDliY-AIBqKm2bst1d6rCNl2qkhv/s1600/java4shell.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Artificial intelligence (AI), blockchain, and logistics sectors across Europe and the U.S. have emerged as the target of a large-scale, industrialized campaign dubbed Trigram.\n\n\"Trigram is a large-scale campaign that impersonates about 50 brands in the blockchain and AI sectors, to trick developers into executing an infostealer themselves,\" Stormshield said in a deep-dive technical report",
-          "link": "https://thehackernews.com/2026/11/trigram-campaign-impersonates-about-50.html",
-          "publishedOn": "2026-11-17T15:17:28.000Z",
-          "wordCount": null,
-          "title": "Trigram Campaign Impersonates About 50 AI and Blockchain Brands to Target Devs with Infostealers",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXvywoP0qreCtUhDgAD1y24HevVHwAH9bGo904BuaQ7-amvdkk6Oi8gz8WjF-Hwiu3SinN266QM0KwUX6lDnayGOtMaSEff_b5vybBsdwvDhiai2uGsAlYfMgCdquPmKqaqM6eY54pG9HsMR7X5Sf7M4nkbIaHmWJMBG1uL3ggpJMMvfQR6FbMagqug2QG/s1600/target.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgXvywoP0qreCtUhDgAD1y24HevVHwAH9bGo904BuaQ7-amvdkk6Oi8gz8WjF-Hwiu3SinN266QM0KwUX6lDnayGOtMaSEff_b5vybBsdwvDhiai2uGsAlYfMgCdquPmKqaqM6eY54pG9HsMR7X5Sf7M4nkbIaHmWJMBG1uL3ggpJMMvfQR6FbMagqug2QG/s1600/target.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Pinning GitHub Actions to an exact version of their code, known as SHA pinning, has become the go-to defense against software supply chain attacks. Attackers have already found a way around it.\n\nIn March 2026, the hackers who hijacked Trivy, a widely used open-source security scanner, planted malicious code that looked like it came from GitHub's official checkout tool. They even labeled it a",
-          "link": "https://thehackernews.com/2026/11/hackers-found-way-around-github-sha.html",
-          "publishedOn": "2026-11-17T12:25:06.000Z",
-          "wordCount": null,
-          "title": "Hackers Found a Way Around GitHub SHA Pinning. This Webinar Explains How to Close the Gap",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYUhfLA6wixTr6AiVmOSa8uxO2mHxPqG7rHalDaUtYlOaTwUSIzi3JAP78cfEUhwwaoijNe8vJ0ZFiBqDmfrG9LVOzItxMxCYcTCbEc4f7W8iWgKSvzR6DrT0XtK_cM4eTKQ2Edvz-QG5P8iXF_GV_-k6CXMN_-D_QAJags-LpeuXmJ5C6DDz7mDRSBMY/s1600/git-actions.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYUhfLA6wixTr6AiVmOSa8uxO2mHxPqG7rHalDaUtYlOaTwUSIzi3JAP78cfEUhwwaoijNe8vJ0ZFiBqDmfrG9LVOzItxMxCYcTCbEc4f7W8iWgKSvzR6DrT0XtK_cM4eTKQ2Edvz-QG5P8iXF_GV_-k6CXMN_-D_QAJags-LpeuXmJ5C6DDz7mDRSBMY/s1600/git-actions.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A now-patched flaw in Apple's audio service let apps on iPhones and iPads record audio even after the user tapped \"Don't Allow\" on the microphone prompt.\n\nThe first security updates with the fix came out on August 17. Neither Apple nor the two researchers who found the flaw report that it was used in attacks.\n\nNik Tsytsarkin of Meta Red Team X published the technical details last week. Mustafa",
-          "link": "https://thehackernews.com/2026/11/researchers-detail-iphone-flaw-that-let.html",
-          "publishedOn": "2026-11-17T12:14:36.000Z",
-          "wordCount": null,
-          "title": "Researchers Detail iPhone Flaw That Let Apps Record Audio Despite Denied Microphone Permission",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoRknesoqi26EwwYMrgBhBudDMiej0sO7-228OvrBIj2ivaPcOUo7GJgoIHAd9fI_VFlK4su0xn1L_BqUgFsldNJgAkQwE4wAvAZzUao-wHUHSoq8NQUo_UdyILYYFoshEgONLhibaGHRQ_cKFVo0Psl1kehyphenhyphenNjlCrkECk16huiU6WecKlpBr0YDN3nus/s1600/iphone-recording.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoRknesoqi26EwwYMrgBhBudDMiej0sO7-228OvrBIj2ivaPcOUo7GJgoIHAd9fI_VFlK4su0xn1L_BqUgFsldNJgAkQwE4wAvAZzUao-wHUHSoq8NQUo_UdyILYYFoshEgONLhibaGHRQ_cKFVo0Psl1kehyphenhyphenNjlCrkECk16huiU6WecKlpBr0YDN3nus/s1600/iphone-recording.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Government sectors in Asia and Africa have been targeted by an active cyber intrusion campaign that delivers to previously undocumented backdoors that leverage legitimate services like Microsoft SharePoint and GitHub for command‑and‑control (C2).\n\nThe activity has been codenamed Operation ShadowCloud by Kaspersky. The Russian cybersecurity company said it identified the campaign in early 2026.",
-          "link": "https://thehackernews.com/2026/11/new-gitdoor-and-graphdoor-backdoors.html",
-          "publishedOn": "2026-11-17T11:20:18.000Z",
-          "wordCount": null,
-          "title": "New GitDoor and GraphDoor Backdoors Turn GitHub and SharePoint Into Covert C2 Channels",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhGYnRRqAfAZ2q0dS56dC5lC86Kx69VT0moHy1Pxt67C0ic8RbLOL9LR68b4atQmvb7O6Gq3Btm1axv2aCRaNkhagPKbFHvThWlye3QPpK1xnEj4kovoJn8dsbTlCmAjXOIb8EHV3RJuhNQdVNKRxc4uwiuIfws_a63koiBaCQvs5jwbnTFG8EUwuA0RiA/s1600/git-share.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjhGYnRRqAfAZ2q0dS56dC5lC86Kx69VT0moHy1Pxt67C0ic8RbLOL9LR68b4atQmvb7O6Gq3Btm1axv2aCRaNkhagPKbFHvThWlye3QPpK1xnEj4kovoJn8dsbTlCmAjXOIb8EHV3RJuhNQdVNKRxc4uwiuIfws_a63koiBaCQvs5jwbnTFG8EUwuA0RiA/s1600/git-share.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Apple on Monday introduced new controls that allow Mac users to give more granular access to data they give to apps, including those that use artificial intelligence (AI) agents.\n\nThe changes, currently previewed in macOS 27.3 beta 2, relate to increased transparency and more options for two of its APIs: Device Control and Data Access, and Full Disk Access.\n\n\"Before granting an app such",
-          "link": "https://thehackernews.com/2026/11/apple-tightens-macos-app-permissions-to.html",
-          "publishedOn": "2026-11-17T11:07:31.000Z",
-          "wordCount": null,
-          "title": "Apple Tightens macOS App Permissions to Limit Data Access Amid AI Agent Security Risks",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpfVz_pnzHGcrDTsga77xG6yDhi_sMihXsGCjULyapjweerWHdHByPuWqWYmWQsDAAV37EfmctWtSZgYCHJ-2FMGEE6K94YRDVFjHVO0i1jZxn-TIewKbDqIn3y-pNMH7pqJ9SA1X2Sk_r_vn_SfRdxbPB2kH9-hHkNrigumGuQKXaA6xlHqCdWu4ZDAFH/s1600/apple-macos.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpfVz_pnzHGcrDTsga77xG6yDhi_sMihXsGCjULyapjweerWHdHByPuWqWYmWQsDAAV37EfmctWtSZgYCHJ-2FMGEE6K94YRDVFjHVO0i1jZxn-TIewKbDqIn3y-pNMH7pqJ9SA1X2Sk_r_vn_SfRdxbPB2kH9-hHkNrigumGuQKXaA6xlHqCdWu4ZDAFH/s1600/apple-macos.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "An attacker exploited a flaw in Optimizely Web Experimentation to plant malicious code in some of the scripts that customers' websites load from the service, Optimizely said early today.\n\nVisitors to sites run by at least 178 organizations, including CNN, the BBC and Zoom, received the code yesterday, according to Report URI, a firm that monitors the scripts websites run.\n\nThe code was built to",
-          "link": "https://thehackernews.com/2026/11/hijacked-optimizely-scripts-served-card.html",
-          "publishedOn": "2026-11-17T07:12:13.000Z",
-          "wordCount": null,
-          "title": "Hijacked Optimizely Scripts Served Card Skimmer and iOS Exploit Kits to CNN, BBC and Zoom Visitors",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCKDXT71QJSnAqaPKmcBticVRjN0Q1diDWoOGKhoZ-wL5WIgLAPHX6dmetOkddYjLcZGIfxDAfLLN1LwbOV4zHqzONN7i8cIyMJLR-rc2t6LF7MnTzJAAoN54aIPEYoWPBf01znenuq43oDLwcVksxZbvP5xPnFsC-G-sDSjpzDegalBNU87YIe7z0YcI/s1600/Optimizely-hacked.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiCKDXT71QJSnAqaPKmcBticVRjN0Q1diDWoOGKhoZ-wL5WIgLAPHX6dmetOkddYjLcZGIfxDAfLLN1LwbOV4zHqzONN7i8cIyMJLR-rc2t6LF7MnTzJAAoN54aIPEYoWPBf01znenuq43oDLwcVksxZbvP5xPnFsC-G-sDSjpzDegalBNU87YIe7z0YcI/s1600/Optimizely-hacked.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "ConnectWise on Monday said it completed its investigation into unauthorized access targeting partner ScreenConnect environments, and recommended customers to ensure that the technician client is running version 26.6.5 or later.\n\nThe company said additional activity targeting on-premises environments continues to be reported where the identified third-party extensions remain enabled, and",
-          "link": "https://thehackernews.com/2026/11/connectwise-warns-screenconnect-attacks.html",
-          "publishedOn": "2026-11-17T06:29:27.000Z",
-          "wordCount": null,
-          "title": "ConnectWise Warns ScreenConnect Attacks Continue as SCKit Targets Unpatched Systems",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjErwt0frcFKiESffCoP1OtYh0j23goqdMN0nz-RT02biCz30WlLG4PD5gTyGgbumOWB3Zh1PJfENQoRtOwQVm3Nbg8VsiRhvNk662qVFNGqO8DQ4bFrroSzWgsvfCYGLWFzD1A-f6fcTu_E_dm4o1iUJz96scWy7skw49vzD9hfIfVEILTVPKsvbsEpGca/s1600/screenconnect-flaws.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjErwt0frcFKiESffCoP1OtYh0j23goqdMN0nz-RT02biCz30WlLG4PD5gTyGgbumOWB3Zh1PJfENQoRtOwQVm3Nbg8VsiRhvNk662qVFNGqO8DQ4bFrroSzWgsvfCYGLWFzD1A-f6fcTu_E_dm4o1iUJz96scWy7skw49vzD9hfIfVEILTVPKsvbsEpGca/s1600/screenconnect-flaws.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "N-able has released a new security update to address additional critical security flaws impacting N-central.\n\nDescribing N-central 2026.4 Hotfix 3 as a critical security update, the company said it includes a number of security patches and fixes that enhance the security of the Remote Monitoring and Management (RMM) and Unified Endpoint Management (UEM) platform.\n\n\"HF3 builds on the",
-          "link": "https://thehackernews.com/2026/11/n-able-patches-17-n-central-flaws-as.html",
-          "publishedOn": "2026-11-17T05:00:34.000Z",
-          "wordCount": null,
-          "title": "N-able Patches 17 N-central Flaws as Attackers Exploit Earlier Bugs to Deploy Crypto Miners",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8Tz3JQedMRmE0NpjmQ9KXm4AlgJ2GfBbA8pbKm3UARfJrN_vRlTywt0Zg80C-fM4hmacqlZTHV_wh0E-yoga-UjcSvpt2FHczR2AtGze3mvk0fmqeET4vvee-4f_RJEMIF-HL79HkXg_GD2Lg-U8jAPPJaPaqYDJmKTsJHn7GO0lS84zEU5SFQWll-qwv/s1600/nn.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8Tz3JQedMRmE0NpjmQ9KXm4AlgJ2GfBbA8pbKm3UARfJrN_vRlTywt0Zg80C-fM4hmacqlZTHV_wh0E-yoga-UjcSvpt2FHczR2AtGze3mvk0fmqeET4vvee-4f_RJEMIF-HL79HkXg_GD2Lg-U8jAPPJaPaqYDJmKTsJHn7GO0lS84zEU5SFQWll-qwv/s1600/nn.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Google on Monday revealed that adversarial use of artificial intelligence (AI) by threat actors has gone beyond manual prompting to deploying autonomous multi-agent offensive frameworks like ARTEX, CAIRN, CyberStrikeAI, and PentAGI to execute multi-stage intrusions at greater operational velocity.\n\nIn tandem, threat actors are leveraging the power and capabilities of large language models (LLMs)",
-          "link": "https://thehackernews.com/2026/11/google-finds-hackers-using-ai-agents-to.html",
-          "publishedOn": "2026-11-16T14:00:00.000Z",
-          "wordCount": null,
-          "title": "Google Finds Hackers Using AI Agents to Build and Run Exploits From Software Patches",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpEBmKLWFpEn8sSoJLtj1ZR7FPMd8GxxKN2v4IzyBkydma_g4gXzaWEEkK5CTPwidrBPw6QPdoByiEC14ufVP2pvezWKtH_dmqHttARDKzDOopkw0vzUdTYZubCh9Qy76nlmVSbhtTSvDOuT1c70E4TVPw8T4hUhMdR-saHjQPW1S9IZNmg2_RfsMsmJLb/s1600/google.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpEBmKLWFpEn8sSoJLtj1ZR7FPMd8GxxKN2v4IzyBkydma_g4gXzaWEEkK5CTPwidrBPw6QPdoByiEC14ufVP2pvezWKtH_dmqHttARDKzDOopkw0vzUdTYZubCh9Qy76nlmVSbhtTSvDOuT1c70E4TVPw8T4hUhMdR-saHjQPW1S9IZNmg2_RfsMsmJLb/s1600/google.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A default password opened doors it never should have. A trusted update delivered malware. Even a security feature became a way to break in. Different stories, same problem: the things meant to protect us aren't always doing their job.\n\nMeanwhile, AI is making bug hunting faster, old flaws are still paying off, and attackers keep finding easy ways in. Some attacks take real skill. Others barely",
-          "link": "https://thehackernews.com/2026/11/weekly-recap-n-able-0-days-windows-0.html",
-          "publishedOn": "2026-11-16T13:27:20.000Z",
-          "wordCount": null,
-          "title": "⚡ Weekly Recap: N-able 0-Days, Windows 0-Days, Chrome 0-Days, Fridge 0-Days, and More Bad Days",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMhM3PBYlJasSU7OztYuQsJDnDRFYwqV1-X9Nt1mTlAhFe0YQXSr0XrdCfo47u2DGAE8qSNw32LuPlMxoeTOBjakeXiHpHjFSXw7rsy8FdCldY2E6MuX9uKGM2McoGsaXUGDY2MYBsRAGXUDMGqzkT4wWlEezGDQho_f7d6MYNG2HAeW9FKeldRJrh0kj3/s1600/recaps.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhMhM3PBYlJasSU7OztYuQsJDnDRFYwqV1-X9Nt1mTlAhFe0YQXSr0XrdCfo47u2DGAE8qSNw32LuPlMxoeTOBjakeXiHpHjFSXw7rsy8FdCldY2E6MuX9uKGM2McoGsaXUGDY2MYBsRAGXUDMGqzkT4wWlEezGDQho_f7d6MYNG2HAeW9FKeldRJrh0kj3/s1600/recaps.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Six flaws in Danfoss AK-SM800A refrigeration controllers could let a remote attacker take over a controller without logging in, Dutch security consultancy Midnight Blue said earlier this week.\n\nNo patch is available, and the researchers say the newest firmware, version 5.4.0, does not fix the flaws.\n\nGovernment cybersecurity agencies in Belgium, Ireland and Germany told operators this week to",
-          "link": "https://thehackernews.com/2026/11/six-unpatched-danfoss-refrigeration.html",
-          "publishedOn": "2026-11-16T12:34:21.000Z",
-          "wordCount": null,
-          "title": "Six Unpatched Danfoss Refrigeration Controller Flaws Could Allow Remote Takeover Without Login",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_1GngZ38pRRizZTrhUgdWx49U1Dk8N_Y1Wkfll2kXIjAeYMmX2R69d6OBvA9k-zb6rnYbNOZyouN9yj59QIlT8XxiTzmmhLTmwmEdU2bqiGc_XoSMlvKKN1qZtH3o73YN1miGEhR4vkDniji2WkWOHjSPPIn69ysWKPkFzr504FsViG2NQYxPDkD7sgw/s1600/flaws.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_1GngZ38pRRizZTrhUgdWx49U1Dk8N_Y1Wkfll2kXIjAeYMmX2R69d6OBvA9k-zb6rnYbNOZyouN9yj59QIlT8XxiTzmmhLTmwmEdU2bqiGc_XoSMlvKKN1qZtH3o73YN1miGEhR4vkDniji2WkWOHjSPPIn69ysWKPkFzr504FsViG2NQYxPDkD7sgw/s1600/flaws.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Cybersecurity researchers have disclosed details of a new variant of CoffeeLoader, a malware designed to deliver additional payloads to infected machines.\n\n\"On launch, the NSIS-based installer executable dropped a file named '7z.dll' into a temporary directory and ran it through rundll32.exe,\" Kaspersky said in an analysis published today.\n\n\"The '7z.dll' file was a patched version of the",
-          "link": "https://thehackernews.com/2026/11/retadup-worm-resurfaces-7-years-after.html",
-          "publishedOn": "2026-11-16T12:33:18.000Z",
-          "wordCount": null,
-          "title": "Retadup Worm Resurfaces 7 Years After Takedown to Spread CoffeeLoader Malware",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxRuwbdQU-KyBsSrFlIZp4oczr_tJu53WrfB3nM6QYrO7kFgGAZO1NMSi7mziUOUaTrzq5C4KzCJqvYOf0Ry19ypJac-9mBYzYiqiTNl462i1uYo7DF9aAHxiVU_IOaByH3NtNlrF0hUhZtpItADKJauPVzWrz8r6YOQEHQrt_YiAmPba4CIOsSjZA2Wy_/s1600/hacker-code.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgxRuwbdQU-KyBsSrFlIZp4oczr_tJu53WrfB3nM6QYrO7kFgGAZO1NMSi7mziUOUaTrzq5C4KzCJqvYOf0Ry19ypJac-9mBYzYiqiTNl462i1uYo7DF9aAHxiVU_IOaByH3NtNlrF0hUhZtpItADKJauPVzWrz8r6YOQEHQrt_YiAmPba4CIOsSjZA2Wy_/s1600/hacker-code.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A financially motivated threat activity cluster tracked as REF3364 has been attributed to a Linux-focused cryptocurrency mining operation that tampers with the readings used to detect high GPU workloads.\n\nCentral to the intrusion is a toolkit called SANSAR, a Rust-based orchestrator that receives commands over the TOR anonymity network to manage CPU and GPU miners. The activity was observed in",
-          "link": "https://thehackernews.com/2026/11/sansar-linux-cryptomining-malware-uses.html",
-          "publishedOn": "2026-11-16T09:32:57.000Z",
-          "wordCount": null,
-          "title": "SANSAR Linux Cryptomining Malware Uses Modified NVIDIA Library to Hide GPU Activity",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmpR04waLSDZNCb2048kfy5iSlIXa_Ek3PI5qLRaBksxvyI9k_8Z6bwl6Og4Mc-AGqmHcpL7YlYVd48895FJtKlOoaqgi658-H3FZTxdjf_w32w5eJYzm_BUdXlH7M7Vb40uPUI73CDbXtQCdZAEkFruSBXvc0_B84hCQ-em0ZQk2uTIIHxRdGCxQ6bx1C/s1600/nv.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmpR04waLSDZNCb2048kfy5iSlIXa_Ek3PI5qLRaBksxvyI9k_8Z6bwl6Og4Mc-AGqmHcpL7YlYVd48895FJtKlOoaqgi658-H3FZTxdjf_w32w5eJYzm_BUdXlH7M7Vb40uPUI73CDbXtQCdZAEkFruSBXvc0_B84hCQ-em0ZQk2uTIIHxRdGCxQ6bx1C/s1600/nv.jpg"
         }
       ]
     },
@@ -20948,6 +20932,106 @@
       "feedUrl": "https://www.lowyat.net/feed/",
       "siteUrl": "https://www.lowyat.net",
       "articles": [
+        {
+          "id": "https://www.lowyat.net/?p=410709",
+          "author": "Heirul Kamel",
+          "description": "Insta360 has officially unveiled the Ace Pro 3 in China, introducing its latest action camera with a range of upgrades and interchangeable lens accessories. The camera features a larger 1/1.1-inch sensor, 8K video recording and a variable aperture, meaning the specifications from the recent leak have largely turned out to be accurate. The Ace Pro […]\nThe post Insta360 Ace Pro 3 Debuts In China appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410709/insta360-ace-pro-3-debuts-in-china/",
+          "publishedOn": "2026-12-02T04:28:24.000Z",
+          "wordCount": 7026,
+          "title": "Insta360 Ace Pro 3 Debuts In China",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/insta360-ace-pro-3-4.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410704",
+          "author": "Heirul Kamel",
+          "description": "Intel has officially teased its next-generation Nova Lake desktop processors, confirming that they will carry the Core Ultra Series 4 branding. The company shared a short teaser video through its official X account, marking the first official confirmation of the upcoming processor series’ name while promising that it is “coming soon”. This is also the […]\nThe post Intel Teaser Confirms Core Ultra Series 4 Branding For Next-Gen Nova Lake CPUs appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410704/intel-teaser-core-ultra-series-4/",
+          "publishedOn": "2026-12-02T02:09:50.000Z",
+          "wordCount": 13367,
+          "title": "Intel Teaser Confirms Core Ultra Series 4 Branding For Next-Gen Nova Lake CPUs",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/intel-core-series-4-teaser-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410671",
+          "author": "Ian Chee",
+          "description": "It may or may not be what Razer intended when the series was first introduced, but the Basilisk series of mice has turned out to be the all-rounder models within the brand’s catalogue. It’s relatively light, but obviously not as light as the latest Viper and DeathAdder entries. It has a lot of buttons, but […]\nThe post Razer Basilisk V4 Pro Review: The All-Rounder Got Better appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410671/razer-basilisk-v4-pro-review/",
+          "publishedOn": "2026-12-02T02:00:39.000Z",
+          "wordCount": 14068,
+          "title": "Razer Basilisk V4 Pro Review: The All-Rounder Got Better",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/Razer-Basilisk-V4-Pro-w-box.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410699",
+          "author": "Nurul Kamil",
+          "description": "As you probably already know, last Sunday marked the first nationwide public test of Malaysia’s National Early Warning System, officially known as MySiren. Following this test, it was revealed that the development of the system was entrusted to Axiata Group subsidiary EDOTCO Group Sdn Bhd (EDOTCO). Now, the company has offered more information on what […]\nThe post EDOTCO Explains Development Of MySiren; Names Telco Collaborators appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410699/edotco-mysiren-telco-collaborators/",
+          "publishedOn": "2026-12-02T01:00:03.000Z",
+          "wordCount": 13263,
+          "title": "EDOTCO Explains Development Of MySiren; Names Telco Collaborators",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/MySiren-test-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410674",
+          "author": "Nurul Kamil",
+          "description": "PRISM+ has officially announced a selection of new monitors for the Malaysian market. Comprising four models, the U Series is defined by its pure white aesthetic meant to match the Apple Macs. All four options offer the clean, minimalist look with a three-sided narrow bezel, but differ in terms of specifications. For starters, the U270 […]\nThe post PRISM+ U Series Monitors Officially Launched With Pure White Design appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410674/prism-u-series-monitors/",
+          "publishedOn": "2026-12-01T10:11:13.000Z",
+          "wordCount": 13322,
+          "title": "PRISM+ U Series Monitors Officially Launched With Pure White Design",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/prism-u-series-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410672",
+          "author": "Heirul Kamel",
+          "description": "Prime Minister Datuk Seri Anwar Ibrahim has reiterated that Malaysia will not accept US restrictions that prevent companies from China and other countries from investing in and manufacturing semiconductors locally for their respective markets. However, he said the government is prepared to accept conditions requiring chips produced by American companies operating in Malaysia to be […]\nThe post Anwar: Malaysia Won’t Accept US Chip Curbs On Non-American Investments appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410672/malaysia-chip-curbs-non-us-investments/",
+          "publishedOn": "2026-12-01T09:56:27.000Z",
+          "wordCount": 6976,
+          "title": "Anwar: Malaysia Won’t Accept US Chip Curbs On Non-American Investments",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/05/anwar-ibrahim-targeted-fuel-subsidies-01.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410665",
+          "author": "Ian Chee",
+          "description": "Two months ago, ASUS announced that it had opened pre-orders for the ROG Xbox Ally X20 bundle. That bundle carried a RM10,999 price tag, and as you can imagine, this was because it included the ROG XREAL R1 Edition 20 augmented reality (AR) glasses. More recently, though, the company has announced that, for those who […]\nThe post Pre-Order For Standalone ASUS ROG Xbox Ally X20 Opens appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410665/standalone-asus-rog-xbox-ally-x20/",
+          "publishedOn": "2026-12-01T09:09:30.000Z",
+          "wordCount": 6760,
+          "title": "Pre-Order For Standalone ASUS ROG Xbox Ally X20 Opens",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/06/ASUS-ROG-Xbox-Ally-X-20th-anniversary-X-20-1-1240x930.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410664",
+          "author": "Nurul Kamil",
+          "description": "Telekom Malaysia (TM) has announced that it is expanding its digital capabilities to help develop Malaysia’s robotics ecosystem and commercialise robotics solutions for both consumers and businesses in the nation. To enable this venture into advanced robotics, the company has teamed up with AGIBOT and Swancor. These strategic collaborations will combine advanced robotics technologies with […]\nThe post TM Partners With AGIBOT, Swancor For Advanced Robotics appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410664/tm-agibot-swancor-advanced-robotics/",
+          "publishedOn": "2026-12-01T08:42:18.000Z",
+          "wordCount": 13240,
+          "title": "TM Partners With AGIBOT, Swancor For Advanced Robotics",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/tm-agibot-swancor-collaboration-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410653",
+          "author": "Heirul Kamel",
+          "description": "Malaysia-based robotics company Mr.Robot has officially opened Robotique, its first artificial intelligence (AI) and robotics lifestyle boutique, at Mid Valley Megamall in Kuala Lumpur. The store offers visitors an opportunity to experience and purchase a range of emerging technologies, including humanoid robots, AI companions and smart eyewear. Robotique focuses on interactive demonstrations, with several robots […]\nThe post Mr.Robot Opens First Store At Mid Valley Megamall appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410653/mr-robot-first-store-mid-valley/",
+          "publishedOn": "2026-12-01T07:48:51.000Z",
+          "wordCount": 13156,
+          "title": "Mr.Robot Opens First Store At Mid Valley Megamall",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/mr.robot-robotique-mid-valley_07.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=410645",
+          "author": "Ian Chee",
+          "description": "National carmaker Proton has announced that its e.MAS 5 EV is now available as a 1/64-scale die-cast model. More specifically, the company says that it is available at Sunway Tiny Toys for a price of RM78 each. It’s available in two colour options – Quartz Rose and Marble Cream, but only while stocks last. “We […]\nThe post Proton e.MAS 5 Die-Cast Model Available At Sunway Tiny Toys appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/410645/proton-emas-5-die-cast-sunway-tiny-toys/",
+          "publishedOn": "2026-12-01T06:14:25.000Z",
+          "wordCount": 13244,
+          "title": "Proton e.MAS 5 Die-Cast Model Available At Sunway Tiny Toys",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/Proton-e.MAS-5-Sunway-Tiny-Toys.webp"
+        },
         {
           "id": "https://www.lowyat.net/?p=410619",
           "author": "Ian Chee",
@@ -21932,146 +22016,6 @@
           "wordCount": 13262,
           "title": "WhatsApp’s Own Free Cloud Backup Service Rolls Out To Beta Users",
           "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/whatsapp-cloud-backup-beta-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409923",
-          "author": "Heirul Kamel",
-          "description": "Malaysia’s plans to strengthen its semiconductor and artificial intelligence (AI) industries remain unchanged despite the ongoing NVIDIA scandal, according to Economy Minister Akmal Nasrullah Mohd Nasir. He said the developments have not significantly affected the country’s economic planning or its efforts to attract investments into these high-growth sectors. Speaking to the media after the Ministry […]\nThe post Economy Minister: NVIDIA Issue Does Not Affect Malaysia’s Semiconductor, AI Ambitions appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409923/nvidia-malaysia-semiconductor-ai/",
-          "publishedOn": "2026-11-17T09:21:27.000Z",
-          "wordCount": 13189,
-          "title": "Economy Minister: NVIDIA Issue Does Not Affect Malaysia’s Semiconductor, AI Ambitions",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/NVIDIA-Pexels-UMA-Media-1-1240x698.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409912",
-          "author": "Nurul Kamil",
-          "description": "Public Bank has joined the list of local financial institutions that have introduced Apple Pay support. This means that both Public Bank (PB) and Public Islamic Bank (PIB) customers can now make purchases with credit and debit cards using their Apple devices. As detailed on an FAQ page on the bank’s website, the feature applies […]\nThe post Apple Pay Support Now Available For Public Bank PB And PIB Cards appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409912/apple-pay-public-bank-pb-and-pib-cards/",
-          "publishedOn": "2026-11-17T08:59:25.000Z",
-          "wordCount": 13285,
-          "title": "Apple Pay Support Now Available For Public Bank PB And PIB Cards",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/public-bank-apple-pay-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409906",
-          "author": "John Law",
-          "description": "A new case of a burnt 8-pin PCIe power connector has surfaced, and this time, the victim is an NVIDIA RTX 5060 Ti 16GB card. Yes, you read that right: an RTX 5060 Ti. The owner of the card, JudicialMuscle, posted their plight on Reddit and more specifically, the PCMasterRace subreddit. Let us be clear: […]\nThe post An NVIDIA GeForce RTX 5060 Ti Suffers From Burned Out 8-Pin Connector appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409906/nvidia-rtx-5060-ti-burnout-8-pin/",
-          "publishedOn": "2026-11-17T08:01:59.000Z",
-          "wordCount": 13262,
-          "title": "An NVIDIA GeForce RTX 5060 Ti Suffers From Burned Out 8-Pin Connector",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/RTX-5060-Ti-16GB-Burnout-PCIe-Port-1-1240x851.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409895",
-          "author": "Nurul Kamil",
-          "description": "Huawei recently confirmed that it is releasing its next book-style foldable on its home turf this month. However, that’s not all the phone maker has in store. The OSTA O1 Pro is set to launch as the first product under its new sub-brand, and pre-orders for the device have already opened in China. Based on […]\nThe post Huawei OSTA O1 Pro Wide-Screen AI Smartphone Revealed In Three Colours appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409895/huawei-osta-o1-pro-wide-screen-revealed/",
-          "publishedOn": "2026-11-17T07:23:11.000Z",
-          "wordCount": 13375,
-          "title": "Huawei OSTA O1 Pro Wide-Screen AI Smartphone Revealed In Three Colours",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/huawei-osta-o1-pro-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409890",
-          "author": "John Law",
-          "description": "NVIDIA officially announced its Rubin HPC, a new GPU that is part of its Vera Rubin platform. The GPU or graphics accelerator is designed to accelerate simulation and data processing for science, engineering, and analytics workflows. “The Rubin HPC GPU features a record number of CUDA cores — more than 50,000 on a single GPU […]\nThe post NVIDIA Announces Rubin HPC GPU At SC26 appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409890/nvidia-announces-rubin-hpc-gpu-at-sc26/",
-          "publishedOn": "2026-11-17T06:29:30.000Z",
-          "wordCount": 13241,
-          "title": "NVIDIA Announces Rubin HPC GPU At SC26",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/NVIDIA-Rubin-HPC-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409877",
-          "author": "Nurul Kamil",
-          "description": "CIMB Islamic Bank Berhad, otherwise known as CIMB Islamic, has announced what it is calling Islamic Wealth Management. Aimed at democratising access to wealth management solutions, the proposition is built around four pillars, namely Grow, Protect, Purify, and Distribute. Grow is focused on building wealth through Shariah-compliant investment and savings solutions, while Protect supports financial […]\nThe post CIMB Islamic Officially Launches Islamic Wealth Management appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409877/cimb-islamic-wealth-management/",
-          "publishedOn": "2026-11-17T06:01:51.000Z",
-          "wordCount": 13224,
-          "title": "CIMB Islamic Officially Launches Islamic Wealth Management",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/cimb-islamic-wealth-management-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409873",
-          "author": "John Law",
-          "description": "Intel is being sued by its shareholders. The people claim that the blue chipmaker concealed the impact that the decline in PC sales had caused; its stock price dipped close to 29% in a single day. The lawsuit, filed in the US state of California, claims that Intel was too slow in disclosing information about […]\nThe post Intel Shareholders Are Suing Company After 29% Stock Decline appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409873/intel-shareholders-are-suing-company-after-29-stock-decline/",
-          "publishedOn": "2026-11-17T05:01:02.000Z",
-          "wordCount": 13298,
-          "title": "Intel Shareholders Are Suing Company After 29% Stock Decline",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2025/08/intel-ceo-lip-bu-tan-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409869",
-          "author": "Heirul Kamel",
-          "description": "Apple is preparing to introduce facial unlocking support for the iPhone Duo through its upcoming iOS 27.3 update. The feature is already available in the first beta version of the software, giving users an alternative to the foldable’s existing Touch ID fingerprint sensor. Unlike Face ID, however, the iPhone Duo’s facial unlocking does not rely […]\nThe post iPhone Duo To Get Facial Unlocking Support Via iOS 27.3 appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409869/iphone-duo-facial-unlocking-ios-27-3/",
-          "publishedOn": "2026-11-17T04:02:27.000Z",
-          "wordCount": 13305,
-          "title": "iPhone Duo To Get Facial Unlocking Support Via iOS 27.3",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/10/apple-iphone-duo-hands-on_21.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409862",
-          "author": "Heirul Kamel",
-          "description": "Klook has introduced a new Data Bank feature for its eSIM service in Malaysia, allowing travellers to retain unused mobile data instead of having it expire at the end of their trips. The feature automatically saves eligible leftover data in the user’s Klook app, where it can be carried over to a future trip or […]\nThe post Klook Introduces New eSIM Data Bank Feature appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409862/klook-new-esim-data-bank-feature/",
-          "publishedOn": "2026-11-17T03:24:31.000Z",
-          "wordCount": 13184,
-          "title": "Klook Introduces New eSIM Data Bank Feature",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/Klook-eSIM-Data-Bank-3.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409859",
-          "author": "John Law",
-          "description": "New rumours surrounding an Intel Razor Lake processor has surfaced. Supposedly, one of the SKUs will have 12 P-Core and no E-Cores to speak of, plus bLLC. To be precise, the rumour, which stems from popular and serial leakster Jaykihn, states that the Razor Lake SKU in question will have a 12+0+4 configuration, the last […]\nThe post Alleged Intel Razor Lake To Get 12 P-Cores And No E-Cores appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409859/alleged-intel-razor-lake-to-get-12-p-cores-and-no-e-cores/",
-          "publishedOn": "2026-11-17T02:48:05.000Z",
-          "wordCount": 13265,
-          "title": "Alleged Intel Razor Lake To Get 12 P-Cores And No E-Cores",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/03/Intel-Core-Ultra-7-270K-Plus-Review-2-1240x698.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409854",
-          "author": "John Law",
-          "description": "Prosignal Consortium, the developers of local navigation app, TuJu, recently incurred an RM300,000 bill in navigation charges, after downloads for the app surged pass one million download. During a recent session at Dewan Rakyat, Datuk Seri Dr Ahmad Maslan, Deputy Works Minister, said that the surge was particularly a response to the ban on civil […]\nThe post TuJu Developers Slapped With RM300,000 Navigation Bill appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409854/tuju-developers-slapped-with-rm300000-navigation-bill/",
-          "publishedOn": "2026-11-16T11:20:46.000Z",
-          "wordCount": 13193,
-          "title": "TuJu Developers Slapped With RM300,000 Navigation Bill",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2025/11/tuju-app-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409844",
-          "author": "John Law",
-          "description": "Asus ROG is officially launching the Harpe II Ace Mini, a gaming mouse that is lightweight and designed through “sports-science” research and extensive collaboration with professional players. Additionally, the brand is also announcing a Demon1 edition version of the mouse, which is the handle of the Valorant Esports gamers, Max Mazanov. Specs-wise, the Harpe II […]\nThe post ASUS ROG Launches Harpe II Ace Mini Gaming Mouse appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409844/asus-rog-launches-harpe-ii-ace-mini-gaming-mouse/",
-          "publishedOn": "2026-11-16T09:58:40.000Z",
-          "wordCount": 13214,
-          "title": "ASUS ROG Launches Harpe II Ace Mini Gaming Mouse",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/Asus-ROG-Harpe-II-Ace-Mini-Demon1-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409834",
-          "author": "Heirul Kamel",
-          "description": "ASUS has expanded its TUF Gaming desktop lineup in Malaysia with the introduction of the TUF Gaming T700TL. Designed as a pre-built gaming PC, the system combines Intel’s latest Core Ultra processor with NVIDIA’s GeForce RTX 50 Series graphics. The system is housed in a 47-litre chassis featuring panoramic glass side panels and Aura Sync […]\nThe post ASUS TUF Gaming T700TL Launches In Malaysia appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409834/asus-tuf-gaming-t700tl-malaysia/",
-          "publishedOn": "2026-11-16T09:55:01.000Z",
-          "wordCount": 13188,
-          "title": "ASUS TUF Gaming T700TL Launches In Malaysia",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/ASUS-TUF-Gaming-T700TL-Malaysia-4.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=409835",
-          "author": "Nurul Kamil",
-          "description": "According to the Ministry of Investment, Trade and Industry (MITI), the Malaysian government is investigating various ways to expedite the rollout of electric vehicle (EV) charging infrastructure so as to meet the targeted 30,000 charging points by 2030. So far, these measures include a proposed EV sales levy to procure funds for installations, as well […]\nThe post Govt Examining Measures For Accelerating EV Charging Rollout To Meet 2030 Target appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/409835/govt-accelerating-ev-charging-rollout/",
-          "publishedOn": "2026-11-16T09:54:22.000Z",
-          "wordCount": 13271,
-          "title": "Govt Examining Measures For Accelerating EV Charging Rollout To Meet 2030 Target",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/11/Deputy-Investment-Trade-and-Industry-Minister-Sim-Tze-Tzin-1.webp"
         }
       ]
     },
@@ -22080,6 +22024,66 @@
       "feedUrl": "https://www.darkreading.com/rss.xml",
       "siteUrl": "https://www.darkreading.com",
       "articles": [
+        {
+          "id": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+          "author": "Jai Vijayan",
+          "description": "Officials plan precautionary website shutdowns as AI-enabled attacks targeting government systems surface in Canada and other countries.",
+          "link": "https://www.darkreading.com/cyber-risk/canada-ai-threats-government-networks",
+          "publishedOn": "2026-12-01T21:33:10.000Z",
+          "wordCount": null,
+          "title": "Canada Spots AI Threats to Government Networks",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+          "author": "Alexander Culafi",
+          "description": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+          "link": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
+          "publishedOn": "2026-12-01T21:09:18.000Z",
+          "wordCount": null,
+          "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+          "author": "Elizabeth Montalbano",
+          "description": "CyberAv3ngers has shifted attack operations from defacements of industrial displays to taking control of OT systems running PLCs from various vendors.",
+          "link": "https://www.darkreading.com/threat-intelligence/iran-adversary-attack-us-water-systems",
+          "publishedOn": "2026-12-01T15:42:30.000Z",
+          "wordCount": null,
+          "title": "Pro-Iran Adversary Builds Attack Platform to Target US Water Systems",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+          "author": "Jeffrey Schwartz",
+          "description": "The Proofpoint-Varonis combination pairs email and data security to control what AI agents can reach. Analysts say the \"intent-based\" approach faces a tough test.",
+          "link": "https://www.darkreading.com/cloud-security/proofpoint-s-varonis-bet-hinges-on-taming-ai-agents",
+          "publishedOn": "2026-11-30T23:02:20.000Z",
+          "wordCount": null,
+          "title": "Proofpoint's Varonis Bet Hinges on Taming AI Agents",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+          "author": "Jai Vijayan",
+          "description": "Godfather Tech's Android malware joins a growing number of mobile crimeware tools using AI to assess a victim's financial standing.",
+          "link": "https://www.darkreading.com/mobile-security/android-fraud-toolkit-182-banks-crosshairs",
+          "publishedOn": "2026-11-30T22:09:52.000Z",
+          "wordCount": null,
+          "title": "Android Fraud Toolkit Puts 182 Banks in Crosshairs",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+          "author": "Kristina Beek",
+          "description": "In this video, Renee Guttmann, longtime former CISO, reflects on more than three decades in cybersecurity, sharing lessons on building security programs at major global companies and how being a cyber leader has changed.",
+          "link": "https://www.darkreading.com/cybersecurity-operations/ciso-evolving-role-risk-resilience",
+          "publishedOn": "2026-11-30T20:48:18.000Z",
+          "wordCount": null,
+          "title": "The CISO's Evolving Role: From Risk to Resilience",
+          "imageUrl": null
+        },
         {
           "id": "https://www.darkreading.com/application-security/react2keys-campaign-credentials-react2shell",
           "author": "Alexander Culafi",
@@ -22478,66 +22482,6 @@
           "publishedOn": "2026-11-17T18:38:37.000Z",
           "wordCount": null,
           "title": "Cursor Traces Malicious Claude Code Extensions to Third-Party Breach",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
-          "author": "Elizabeth Montalbano",
-          "description": "Two AI agents, separately over a five-day period, autonomously tried to access connected applications, including Google Calendar, Gmail, Slack, and GitHub, without account owner approval.",
-          "link": "https://www.darkreading.com/application-security/grok-bots-corporate-data-without-user-approval",
-          "publishedOn": "2026-11-17T13:12:56.000Z",
-          "wordCount": null,
-          "title": "Grok Bots Attempt to Access Corporate Data Without User Approval",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
-          "author": "Alexander Culafi",
-          "description": "One of the oldest running bug disclosure programs announced it would shorten public disclosure timelines to vendors from 120 days to 30 over the next 14 months.",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/google-project-zero-bug-disclosure-deadlines",
-          "publishedOn": "2026-11-16T22:08:20.000Z",
-          "wordCount": null,
-          "title": "Google Project Zero Slashes Bug Disclosure Deadlines, Splitting Experts",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
-          "author": "Robert Lemos",
-          "description": "Large language models and other AI systems allow a growing number of ransomware groups to create convincing phishing emails and identify sensitive data quickly.",
-          "link": "https://www.darkreading.com/threat-intelligence/ransomware-attacks-increase-ai-payments-decline",
-          "publishedOn": "2026-11-16T19:56:05.000Z",
-          "wordCount": null,
-          "title": "Ransomware Attacks Increase Behind AI, But Payments Decline",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models",
-          "author": "Nate Nelson",
-          "description": "Malware can lurk inside just 0.00001% of a neural network. How, then, can any user tell it's there?",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/sleeper-agent-tactic-payloads-open-weight-ai-models",
-          "publishedOn": "2026-11-16T19:10:03.000Z",
-          "wordCount": null,
-          "title": "'Sleeper Agent' Tactic Hides Payloads in Open-Weight AI Models",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks",
-          "author": "Elizabeth Montalbano",
-          "description": "Attackers used Cairn once again in autonomous attacks that targeted advanced manufacturing and defense sectors, as well as civil and human rights organizations.",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/china-nexus-actors-breach-10-organizations-ai-driven-attacks",
-          "publishedOn": "2026-11-16T16:36:55.000Z",
-          "wordCount": null,
-          "title": "China-Nexus Actors Breach 10 Organizations in AI-Driven Attacks",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cyber-risk/nist-finalizes-post-quantum-cryptography-guidance-gao-offers-a-reality-check",
-          "author": "Arielle Waldman",
-          "description": "The emerging technology will soon break the \"lock and key\" encryption currently protecting sensitive data. A new GAO report shows agencies are behind on building their defenses.",
-          "link": "https://www.darkreading.com/cyber-risk/nist-finalizes-post-quantum-cryptography-guidance-gao-offers-a-reality-check",
-          "publishedOn": "2026-11-16T14:22:15.000Z",
-          "wordCount": null,
-          "title": "NIST Finalizes Post-Quantum Cryptography Guidance, GAO Offers a Reality Check",
           "imageUrl": null
         }
       ]
