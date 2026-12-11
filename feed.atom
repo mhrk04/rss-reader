@@ -2,10 +2,328 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
     <id>https://mhrk04.github.io/rss-reader/index.html</id>
     <title>Mhaziqrk RSS Feed</title>
-    <updated>2026-12-09T23:18:29.767Z</updated>
+    <updated>2026-12-11T01:23:11.644Z</updated>
     <generator>osmosfeed 1.15.1</generator>
     <link rel="alternate" href="https://mhrk04.github.io/rss-reader/index.html"/>
     <link rel="self" href="https://mhrk04.github.io/rss-reader/feed.atom"/>
+    <entry>
+        <title type="html"><![CDATA[Researchers Trick Offensive AI Agents Into Playing Video Games]]></title>
+        <id>https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games</id>
+        <link href="https://www.darkreading.com/cybersecurity-operations/researchers-trick-offensive-ai-agents-video-games"/>
+        <updated>2026-12-10T21:43:49.000Z</updated>
+        <summary type="html"><![CDATA[The agents chased Tetris, NetHack, and Frogger challenges instead of exploiting real AWS vulnerabilities, showing how games can buy defenders time to respond.]]></summary>
+        <author>
+            <name>Alexander Culafi</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Who Knew DNA Could Secure Data Storage?]]></title>
+        <id>https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage</id>
+        <link href="https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage"/>
+        <updated>2026-12-10T20:38:29.000Z</updated>
+        <summary type="html"><![CDATA[New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.]]></summary>
+        <author>
+            <name>Arielle Waldman</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Sharing Isn't Caring: Break One System, Chill a Whole Industry]]></title>
+        <id>https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk</id>
+        <link href="https://www.darkreading.com/cyber-risk/sector-shared-systems-driving-risk"/>
+        <updated>2026-12-10T19:38:50.000Z</updated>
+        <summary type="html"><![CDATA[Entire industries are increasingly relying on the same operational technology and software supply chains, which is driving up the economic impact of cyberattacks, experts warn.]]></summary>
+        <author>
+            <name>Robert Lemos</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation]]></title>
+        <id>https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html</id>
+        <link href="https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html"/>
+        <updated>2026-12-10T18:44:25.000Z</updated>
+        <summary type="html"><![CDATA[A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed.
+
+Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface.
+
+"An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls]]></title>
+        <id>https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html</id>
+        <link href="https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html"/>
+        <updated>2026-12-10T18:18:28.000Z</updated>
+        <summary type="html"><![CDATA[Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw.
+
+"An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories]]></title>
+        <id>https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html</id>
+        <link href="https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html"/>
+        <updated>2026-12-10T18:07:02.000Z</updated>
+        <summary type="html"><![CDATA[How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people.
+
+There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws]]></title>
+        <id>https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html</id>
+        <link href="https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"/>
+        <updated>2026-12-10T17:43:18.000Z</updated>
+        <summary type="html"><![CDATA[Unpatched flaws in orjson, a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today.
+
+The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Emperador Ransomware Attack Spills From One Company to Another]]></title>
+        <id>https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another</id>
+        <link href="https://www.darkreading.com/cyberattacks-data-breaches/emperador-ransomware-attack-one-company-another"/>
+        <updated>2026-12-10T16:33:02.000Z</updated>
+        <summary type="html"><![CDATA[The Imperialis threat group used credentials obtained from one intrusion to target a sister company in a coordinated attack.]]></summary>
+        <author>
+            <name>Jai Vijayan</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Two New Linux TCP/IP Bugs Give a Low-Privilege Account Root Without a User Namespace]]></title>
+        <id>https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html</id>
+        <link href="https://thehackernews.com/2026/12/two-new-linux-tcpip-bugs-give-low.html"/>
+        <updated>2026-12-10T16:23:21.000Z</updated>
+        <summary type="html"><![CDATA[Two flaws in the Linux kernel's TCP/IP code can let an ordinary local user gain root on an unpatched machine, security researcher Hyunwoo Kim reported yesterday.
+
+His exploits did not need a user namespace, a kernel feature that defenders often restrict to make this kind of attack harder. Fixes for both are already in the main Linux branches.
+
+The flaws sit in how the kernel handles network]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts]]></title>
+        <id>https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html</id>
+        <link href="https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html"/>
+        <updated>2026-12-10T14:00:57.000Z</updated>
+        <summary type="html"><![CDATA[A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure.
+
+The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8), was discovered by Searchlight Cyber researcher Adam Kues in the ASP.NET Framework and Microsoft's Internet Information Services (IIS) web server. It was]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[NVIDIA Reflex 2 With Frame Warp Now Available For Download]]></title>
+        <id>https://www.lowyat.net/?p=411364</id>
+        <link href="https://www.lowyat.net/2026/411364/nvidia-reflex-2-with-frame-warp-now-available-for-download/"/>
+        <updated>2026-12-10T12:26:39.000Z</updated>
+        <summary type="html"><![CDATA[NVIDIA is announcing the availability of Reflex 2 with its latest Frame Warp technology. The new latency-reducing feature is the follow up to 2020’s Reflex promising a further reduction by up to 74% in competitive titles like The Finals. “With NVIDIA Reflex 2, we are introducing an additional approach to reducing latency on laptops and […]
+The post NVIDIA Reflex 2 With Frame Warp Now Available For Download appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>John Law</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Glucose Monitor Bugs Could Open Door to Fatal Overdoses]]></title>
+        <id>https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses</id>
+        <link href="https://www.darkreading.com/vulnerabilities-threats/glucose-monitor-bugs-fatal-overdoses"/>
+        <updated>2026-12-10T11:20:00.000Z</updated>
+        <summary type="html"><![CDATA[Diabetes monitors can be hacked, but certain Chinese IoT vendors aren't rushing to fix them. This poses a real, if not likely, risk to diabetes patients, especially those using automatic insulin pumps.]]></summary>
+        <author>
+            <name>Nate Nelson</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It]]></title>
+        <id>https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html</id>
+        <link href="https://thehackernews.com/2026/12/the-hackers-toolkit-is-already-on-your.html"/>
+        <updated>2026-12-10T11:19:29.000Z</updated>
+        <summary type="html"><![CDATA[Your security team sees PowerShell running on an endpoint. It's a legitimate Windows utility, used every day by IT administrators.
+
+But this time, it could be an attacker.
+
+How would your team tell the difference?
+
+In Bitdefender's 2025 analysis of 700,000 incidents, living-off-the-land (LOTL) binaries appeared in 84% of attacks. Yet malicious activity represents only a tiny fraction of everyday]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs]]></title>
+        <id>https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html</id>
+        <link href="https://thehackernews.com/2026/12/hackers-turn-opencode-ai-coding-agent.html"/>
+        <updated>2026-12-10T10:45:54.000Z</updated>
+        <summary type="html"><![CDATA[Microsoft haș disclosed details of a ClickFix campaign targeting cryptocurrency users to install a malicious browser extension and abuse a legitimate artificial intelligence (AI) coding agent.
+
+"The campaign uses a fake CAPTCHA to instruct targets to paste a PowerShell command into the Windows Run dialog box," the tech giant said. "The command downloads an installer that adds a malicious PDF]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple HomeView With Robotic Arm To Launch In 2027]]></title>
+        <id>https://www.lowyat.net/?p=411361</id>
+        <link href="https://www.lowyat.net/2026/411361/apple-homeview-robotic-arm-launch-2027/"/>
+        <updated>2026-12-10T10:28:39.000Z</updated>
+        <summary type="html"><![CDATA[Apple launched the HomeView smart hub back in October 2026, complete with Apple Intelligence and the new Siri AI. That said, it probably wasn’t the version of the product that fans of the brand were looking forward to seeing. After all, when rumours of such a product first surfaced back in 2024, the item was […]
+The post Apple HomeView With Robotic Arm To Launch In 2027 appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>Ian Chee</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[U Mobile Adds New Travel Perks To ULTRA Global 98 And Family 128 Plans]]></title>
+        <id>https://www.lowyat.net/?p=411342</id>
+        <link href="https://www.lowyat.net/2026/411342/u-mobile-travel-perks-ultra-postpaid/"/>
+        <updated>2026-12-10T09:45:14.000Z</updated>
+        <summary type="html"><![CDATA[U Mobile is expanding its ULTRA Global 98 and ULTRA Family 128 postpaid plans with new, exclusive travel benefits. These include access to free international roaming data, travel insurance and several airport-related privileges. To recap, U Mobile introduced both aforementioned plans in April this year, alongside other ULTRA postpaid and prepaid offerings. As their names […]
+The post U Mobile Adds New Travel Perks To ULTRA Global 98 And Family 128 Plans appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>Heirul Kamel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[vivo V80 FE Officially Launches With ZEISS Imaging, 7,000mAh Battery]]></title>
+        <id>https://www.lowyat.net/?p=411343</id>
+        <link href="https://www.lowyat.net/2026/411343/vivo-v80-fe-launch-zeiss-imaging/"/>
+        <updated>2026-12-10T09:37:24.000Z</updated>
+        <summary type="html"><![CDATA[Earlier this week, vivo confirmed that it is launching the V80 FE in Malaysia. Now, just as promised, the latest addition to the brand’s V series has made its official debut on our shores. As the successor to the V70 FE, this model brings a major upgrade in terms of imaging, thanks to the new […]
+The post vivo V80 FE Officially Launches With ZEISS Imaging, 7,000mAh Battery appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>Nurul Kamil</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[MSI EDGEMESA N AI+ RTX Spark Hands On: Portability and AI Power Of A Different Kind]]></title>
+        <id>https://www.lowyat.net/?p=411332</id>
+        <link href="https://www.lowyat.net/2026/411332/msi-edgemesa-n-ai-rtx-spark-hands-on/"/>
+        <updated>2026-12-10T09:10:00.000Z</updated>
+        <summary type="html"><![CDATA[MSI is having a final product presentation in Malaysia for the year, and while we got a chance to check in here from NVIDIA about its RTX Spark platform at Bangkok earlier, I never personally got a chance to check out any of their mini PCs. Today, I briefly managed to get up close and […]
+The post MSI EDGEMESA N AI+ RTX Spark Hands On: Portability and AI Power Of A Different Kind appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>John Law</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[WhatsApp Rolls Out Optional Scam Alert Feature For Identifying Fraud]]></title>
+        <id>https://www.lowyat.net/?p=411327</id>
+        <link href="https://www.lowyat.net/2026/411327/whatsapp-scam-alert-feature/"/>
+        <updated>2026-12-10T07:33:16.000Z</updated>
+        <summary type="html"><![CDATA[WhatsApp recently announced a new feature meant to warn users when a message sent from an unfamiliar user may be a scam. Called Scam Alert, it is intended to serve as an additional layer of protection on the messaging platform. The optional tool will pause the chat and provide more information on the sender, including […]
+The post WhatsApp Rolls Out Optional Scam Alert Feature For Identifying Fraud appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>Nurul Kamil</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups]]></title>
+        <id>https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html</id>
+        <link href="https://thehackernews.com/2026/12/apache-patches-critical-http2-flaw-that.html"/>
+        <updated>2026-12-10T07:27:01.000Z</updated>
+        <summary type="html"><![CDATA[A critical flaw in Apache HTTP Server's HTTP/2 module allows a remote attacker to corrupt the server's memory, crash one of its child processes, and potentially lead to remote code execution.
+
+Only servers that have HTTP/2 turned on and that perform reverse DNS lookups of a client's address are affected. Version 2.4.72, released yesterday, fixes the flaw.
+
+The Apache Software Foundation]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Apple Reportedly Has No Plans For An iPhone Air 3]]></title>
+        <id>https://www.lowyat.net/?p=411318</id>
+        <link href="https://www.lowyat.net/2026/411318/apple-no-plans-for-iphone-air-3/"/>
+        <updated>2026-12-10T07:02:14.000Z</updated>
+        <summary type="html"><![CDATA[Apple could be preparing to discontinue its iPhone Air lineup after just a few generations. According to a Chinese tipster on Weibo, the model is not included in Apple’s internal product roadmap for 2027 and 2028. This suggests that the company could put the series on hold, or even potentially abandon it altogether. In other […]
+The post Apple Reportedly Has No Plans For An iPhone Air 3 appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>Heirul Kamel</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw]]></title>
+        <id>https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html</id>
+        <link href="https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html"/>
+        <updated>2026-12-10T06:41:22.000Z</updated>
+        <summary type="html"><![CDATA[Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.
+
+The threat intelligence firm said it observed an exploitation attempt targeting Ivanti ITSM through its global honeypot network. The activity took the form of a crafted HTTP POST request containing a JSON-based .NET]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Dell Creator Edition With RTX Spark Now Available In The Mini PC Form Factor]]></title>
+        <id>https://www.lowyat.net/?p=411319</id>
+        <link href="https://www.lowyat.net/2026/411319/dell-creator-edition-with-rtx-spark-now-available-in-the-mini-pc-form-factor/"/>
+        <updated>2026-12-10T06:41:02.000Z</updated>
+        <summary type="html"><![CDATA[Dell Malaysia is launching its latest mini PC, the self-named Dell Creator Edition, and in keeping with the trend, it is an NVIDIA RTX Spark-powered machine. This machine falls in line with the launch of other RTX Spark mini PCs from other brands back in September this year. In this case, Dell seems to be […]
+The post Dell Creator Edition With RTX Spark Now Available In The Mini PC Form Factor appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>John Law</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability]]></title>
+        <id>https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html</id>
+        <link href="https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html"/>
+        <updated>2026-12-10T06:25:53.000Z</updated>
+        <summary type="html"><![CDATA[Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.
+
+The first of the two flaws is CVE-2026-144435 (CVSS v3 score: 6.5/CVSS v4 score: 8.5), which affects the Web Interface of F5 AI Guardrails and F5 AI Red Team.
+
+"When the CAI_MODERATOR_ALLOW_WORKFLOW_PRIVATE_URL configuration is set]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access]]></title>
+        <id>https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html</id>
+        <link href="https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html"/>
+        <updated>2026-12-10T06:20:08.000Z</updated>
+        <summary type="html"><![CDATA[Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.
+
+The vulnerability, tracked as CVE-2026-131530 (CVSS score: 6.5), is a case of code injection impacting the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway that could allow an unauthenticated, remote attacker to]]></summary>
+        <author>
+            <name>info@thehackernews.com (The Hacker News)</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[Xiaomi Officially Launches New Smart Home Products, Including Mijia Tri-Drum Washer Dryer Pro 14.5kg]]></title>
+        <id>https://www.lowyat.net/?p=411298</id>
+        <link href="https://www.lowyat.net/2026/411298/xiaomi-new-smart-home-products/"/>
+        <updated>2026-12-10T06:07:07.000Z</updated>
+        <summary type="html"><![CDATA[Xiaomi has launched new additions to its smart home lineup for the local market. These include the Mijia Tri-Drum Washer Dryer Pro 14.5kg, Mijia Vacuum Cleaner 4 Max, and the Mijia Refrigerator Pro Multi-Door 560L. Starting with the Mijia Tri-Drum Washer Dryer Pro 14.5kg, its defining trait is the triple-drum design, which allows users to […]
+The post Xiaomi Officially Launches New Smart Home Products, Including Mijia Tri-Drum Washer Dryer Pro 14.5kg appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>Nurul Kamil</name>
+        </author>
+    </entry>
+    <entry>
+        <title type="html"><![CDATA[SK Hynix To Build Malaysian Chip Back-End Processing Facility]]></title>
+        <id>https://www.lowyat.net/?p=411297</id>
+        <link href="https://www.lowyat.net/2026/411297/sk-hynix-build-malaysian-chip-facility/"/>
+        <updated>2026-12-10T05:58:48.000Z</updated>
+        <summary type="html"><![CDATA[The memory shortage is starting to feel less like a crisis and more like the new normal. According to SK Group Chairman Chey Tae-won, it is expected to last until 2030. He also said that its subsidiary SK Hynix, one of the three largest memory makers in the world, is working on implementing measures to […]
+The post SK Hynix To Build Malaysian Chip Back-End Processing Facility appeared first on Lowyat.NET.]]></summary>
+        <author>
+            <name>Ian Chee</name>
+        </author>
+    </entry>
     <entry>
         <title type="html"><![CDATA[Critical Microsoft 'NemesIIS' Flaw Under Active Exploitation]]></title>
         <id>https://www.darkreading.com/vulnerabilities-threats/critical-microsoft-nemesiis-flaw-active-exploitation</id>
@@ -2569,307 +2887,6 @@ Then there’s the question of who gets to use what. Stolen logins are opening]]
         <summary type="html"><![CDATA[The threat actors behind the PolinRider campaign have been observed planting a Python loader in GitHub repositories, as evidence emerges that the activity may have started as far back as February 2025.
 
 "The loader hides in a small utils package or in conftest.py," SafeDep said in a report published this week. "When Python imports the file, the loader reads the newest transaction that an]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Most Wanted: The Phishing Kits and Techniques Getting Past Security Controls]]></title>
-        <id>https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html</id>
-        <link href="https://thehackernews.com/2026/11/most-wanted-phishing-kits-and.html"/>
-        <updated>2026-11-26T10:57:55.000Z</updated>
-        <summary type="html"><![CDATA[Every phishing attack has to get past email security, web filtering, and safe browsing before it reaches an employee. Some kits manage that far more often than others, and those are the kits that security teams need to know about.
-
-At Push Security, we measure this as breakthrough rate: The share of attacks that get past email security, web gateways, and safe browsing to reach the user.
-
-How an]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[1Password Hacked, Customer Data and Source Code Stolen in GitHub Account Breach]]></title>
-        <id>https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html</id>
-        <link href="https://thehackernews.com/2026/11/1password-hacked-customer-data-and.html"/>
-        <updated>2026-11-26T10:57:25.000Z</updated>
-        <summary type="html"><![CDATA[Popular password management software 1Password on Wednesday disclosed a security incident involving its backend systems that led to the unauthorized access of some customer information, but emphasized that customer password vaults and other secrets were not accessed.
-
-"While we took immediate steps to contain the incident, the attacker gained access to some of our backend systems and accessed a]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[BYD Malaysia Begins Local Assembly Plans; Shark 6 Selected As First Model]]></title>
-        <id>https://www.lowyat.net/?p=410478</id>
-        <link href="https://www.lowyat.net/2026/410478/byd-malaysia-local-assembly-shark-6/"/>
-        <updated>2026-11-26T10:26:27.000Z</updated>
-        <summary type="html"><![CDATA[BYD Malaysia previously announced that it would partner with its local distributor, Sime Motors, for its local assembly plans. More recently, the company has announced that these plans commence today, with the Shark 6 being selected as the first model for local assembly. As previously reported, this will be done at the assembly facility run […]
-The post BYD Malaysia Begins Local Assembly Plans; Shark 6 Selected As First Model appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Ian Chee</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[NVIDIA Reportedly Halts AI Server Shipments To Malaysia, Other Southeast Asian Countries]]></title>
-        <id>https://www.lowyat.net/?p=410482</id>
-        <link href="https://www.lowyat.net/2026/410482/nvidia-halts-ai-server-malaysia/"/>
-        <updated>2026-11-26T09:26:33.000Z</updated>
-        <summary type="html"><![CDATA[NVIDIA has reportedly instructed its manufacturing partners to halt shipments of servers containing its AI chips to Malaysia, Singapore, Thailand, and Indonesia. According to the Financial Times (FT), the move comes as the US government tightens export controls in an effort to prevent Chinese companies from circumventing restrictions on advanced AI hardware. The publication reported […]
-The post NVIDIA Reportedly Halts AI Server Shipments To Malaysia, Other Southeast Asian Countries appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Heirul Kamel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[You Can Now Sign Up For Maxis Plans And Device Bundles At Switch, Urban Republic]]></title>
-        <id>https://www.lowyat.net/?p=410479</id>
-        <link href="https://www.lowyat.net/2026/410479/maxis-plans-switch-urban-republic/"/>
-        <updated>2026-11-26T09:02:38.000Z</updated>
-        <summary type="html"><![CDATA[Maxis has announced that it is teaming up with CG Computers, the retail group running Switch and Urban Republic. The shop-in-shop partnership brings the telco’s postpaid plans and device bundles to the aforementioned stores across Malaysia. What this essentially means is that customers can pick a new device, select a Maxis plan, and set up […]
-The post You Can Now Sign Up For Maxis Plans And Device Bundles At Switch, Urban Republic appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Nurul Kamil</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[1Password Confirms Data Breach; Limited Info Stolen, Passwords Safe]]></title>
-        <id>https://www.lowyat.net/?p=410473</id>
-        <link href="https://www.lowyat.net/2026/410473/1password-confirm-breach-passwords-safe/"/>
-        <updated>2026-11-26T08:41:47.000Z</updated>
-        <summary type="html"><![CDATA[If you’re someone who relies on a password manager, it’s always pretty anxiety-inducing when one announces that it has suffered a security breach. That’s probably what happened to users of 1Password when it announced that it had experienced one such event itself. The good news is that passwords remain safe. On the other hand, the […]
-The post 1Password Confirms Data Breach; Limited Info Stolen, Passwords Safe appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Ian Chee</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[EA Brings Back Late Commentator John Motson To FC 27 With AI]]></title>
-        <id>https://www.lowyat.net/?p=410469</id>
-        <link href="https://www.lowyat.net/2026/410469/ea-john-motson-fc-27-ai/"/>
-        <updated>2026-11-26T08:03:10.000Z</updated>
-        <summary type="html"><![CDATA[Electronic Arts (EA) is bringing back the voice of late football commentator John Motson through an AI recreation in EA Sports FC 27. The feature arrives today, 26 November, as part of Title Update v1.3.0, giving players the option to hear the legendary broadcaster commentate on their matches once again. As reported by the BBC, […]
-The post EA Brings Back Late Commentator John Motson To FC 27 With AI appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Heirul Kamel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cyprus Becomes Espionage Target for Iranian Hackers]]></title>
-        <id>https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers</id>
-        <link href="https://www.darkreading.com/cyberattacks-data-breaches/cyprus-espionage-target-iranian-hackers"/>
-        <updated>2026-11-26T08:00:00.000Z</updated>
-        <summary type="html"><![CDATA[A previously undocumented Iranian threat group called "Volant Manticore" is targeting Cypriot organizations as part of an intelligence-gathering effort for Tehran.]]></summary>
-        <author>
-            <name>Jai Vijayan</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation]]></title>
-        <id>https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html</id>
-        <link href="https://thehackernews.com/2026/11/drupal-warns-of-new-highly-critical.html"/>
-        <updated>2026-11-26T07:02:34.000Z</updated>
-        <summary type="html"><![CDATA[Drupal has warned of a new "highly critical" security flaw impacting Drupal core that it said has been exploited in the wild.
-
-The vulnerability, tracked as CVE-2026-136716 (CVSS score: N/A), has been described as a case of improper checking for unusual or exceptional conditions. It also relates to CVE-2026-132165 aka Fail2Install in that it addresses remaining vulnerable installation states]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hackers Exploit 10 Vulnerabilities Across Mitel, Juniper, Vates, and Danfoss Products]]></title>
-        <id>https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html</id>
-        <link href="https://thehackernews.com/2026/11/hackers-exploit-10-vulnerabilities.html"/>
-        <updated>2026-11-26T06:44:46.000Z</updated>
-        <summary type="html"><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added 10 security flaws to its Known Exploited Vulnerabilities (KEV) catalog, including five vulnerabilities impacting Mitel MiCollab that were disclosed last week.
-
-The Mitel MiCollab vulnerabilities are listed below -
-
-
-  CVE-2026-133275 (CVSS score: 5.3) - An arbitrary file upload vulnerability in the Audio, Web and]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Enjoy Flexible Payments With PayLater By Grab, Scan Any DuitNow QR]]></title>
-        <id>https://www.lowyat.net/?p=410464</id>
-        <link href="https://www.lowyat.net/2026/410464/paylater-by-grab-duitnow-qr/"/>
-        <updated>2026-11-26T06:23:58.000Z</updated>
-        <summary type="html"><![CDATA[Since its launch, PayLater by Grab has allowed Malaysians to be more flexible when it comes to spending, with consumers having the option to own a new product now and pay for it in instalments later. That said, this has not always been a smooth ride, with confusion surrounding whether a certain seller supports the […]
-The post Enjoy Flexible Payments With PayLater By Grab, Scan Any DuitNow QR appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Evelyn Chu</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[MacBook Air May Get Major Redesign, OLED Display As Early As 2027]]></title>
-        <id>https://www.lowyat.net/?p=410460</id>
-        <link href="https://www.lowyat.net/2026/410460/macbook-air-redesign-oled-2027/"/>
-        <updated>2026-11-26T05:20:26.000Z</updated>
-        <summary type="html"><![CDATA[After refreshing its MacBook Pro lineup last month, Apple is expected to update the MacBook Air next. The new lightweight laptop is reportedly debuting sometime in spring 2027, but no major overhauls seem to be planned. However, a redesign is still supposedly in the cards, and that is said to happen with the generation after […]
-The post MacBook Air May Get Major Redesign, OLED Display As Early As 2027 appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Nurul Kamil</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Haier Launches M90, M92, M96 UltraSense AI QD-Mini LED TVs]]></title>
-        <id>https://www.lowyat.net/?p=410445</id>
-        <link href="https://www.lowyat.net/2026/410445/haier-m90-m92-m96-ultrasense-ai-tv/"/>
-        <updated>2026-11-26T04:36:14.000Z</updated>
-        <summary type="html"><![CDATA[Chinese home appliance brand Haier added new smart TV entries into its product catalogue. These are the M90, M92, and M96, which fall under the UltraSense AI QD-Mini LED TV series. As you’d expect from the name, these come with AI-powered features, which apply to not only visuals, but also to the sound produced by […]
-The post Haier Launches M90, M92, M96 UltraSense AI QD-Mini LED TVs appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Ian Chee</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[13 Malicious NuGet Packages Turn Fake .NET Job Assessments Into Malware Delivery Traps]]></title>
-        <id>https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html</id>
-        <link href="https://thehackernews.com/2026/11/13-malicious-nuget-packages-turn-fake.html"/>
-        <updated>2026-11-26T03:48:52.000Z</updated>
-        <summary type="html"><![CDATA[Cybersecurity researchers have discovered 13 malicious NuGet packages that are designed to target Windows .NET developers under the guise of a fake take-home job assessment.
-
-"Most of the packages pose as WinUI 3 and WPF [Windows Presentation Foundation] button controls," Socket security researcher Kush Pandya said in a technical write-up. "In the versions we analyzed, building or running a]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[WhatsApp Finally Starts Rolling Out Scheduled Messages]]></title>
-        <id>https://www.lowyat.net/?p=410440</id>
-        <link href="https://www.lowyat.net/2026/410440/whatsapp-scheduled-messages-feature/"/>
-        <updated>2026-11-26T01:38:44.000Z</updated>
-        <summary type="html"><![CDATA[With the recent rounds of updates, WhatsApp has been focusing on delivering features requested by users, as well as adding functions other messaging platforms have had for a while now. This time is no different, as the app’s latest blog post introduces scheduled messages. Described in the post as one of the platform’s most requested […]
-The post WhatsApp Finally Starts Rolling Out Scheduled Messages appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Nurul Kamil</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[PM: Govt Exploring AI Wealth Fund For Malaysians]]></title>
-        <id>https://www.lowyat.net/?p=410437</id>
-        <link href="https://www.lowyat.net/2026/410437/govt-exploring-ai-wealth-fund/"/>
-        <updated>2026-11-26T00:57:19.000Z</updated>
-        <summary type="html"><![CDATA[The government is exploring the establishment of an artificial intelligence (AI) wealth fund that would allow Malaysians to share in the economic gains generated by the technology. Prime Minister Datuk Seri Anwar Ibrahim said he had instructed the Communications and Digital ministries to study the proposal and examine possible approaches to implementing it. Speaking on […]
-The post PM: Govt Exploring AI Wealth Fund For Malaysians appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Heirul Kamel</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Attackers Target .NET Developers With Poisoned Job Assessments]]></title>
-        <id>https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments</id>
-        <link href="https://www.darkreading.com/threat-intelligence/attackers-net-developers-poisoned-job-assessments"/>
-        <updated>2026-11-25T15:48:04.000Z</updated>
-        <summary type="html"><![CDATA[Researchers discovered 13 malicious NuGet packages as part of a fake recruitment campaign that spreads malware and gives attackers access to developers' machines.]]></summary>
-        <author>
-            <name>Elizabeth Montalbano</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[It's a Bot World. We're Just Living in It]]></title>
-        <id>https://www.darkreading.com/cyber-risk/bot-world-just-living</id>
-        <link href="https://www.darkreading.com/cyber-risk/bot-world-just-living"/>
-        <updated>2026-11-25T15:20:27.000Z</updated>
-        <summary type="html"><![CDATA[Bot detection has become a losing game. Security teams need to limit privileged access for humans and their machine counterparts equally.]]></summary>
-        <author>
-            <name>Arielle Waldman</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Cyber Insurers See New Divide: AI Defense 'Haves' &amp; 'Have Nots']]></title>
-        <id>https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide</id>
-        <link href="https://www.darkreading.com/cybersecurity-operations/cyber-insurers-see-new-ai-divide"/>
-        <updated>2026-11-25T15:00:00.000Z</updated>
-        <summary type="html"><![CDATA[Dark Reading Confidential Episode 23: Cyber insurers share their view of the AI-driven threat landscape and how mounting challenges are putting pressure on both sides of the policy, leaving the current model unsustainable.]]></summary>
-        <author>
-            <name>Dark Reading Editorial Team</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[YTL AI Labs Launches Cikgu ILMU To Support Children’s Learning]]></title>
-        <id>https://www.lowyat.net/?p=410430</id>
-        <link href="https://www.lowyat.net/2026/410430/ytl-ai-labs-launches-cikgu-ilmu/"/>
-        <updated>2026-11-25T14:42:09.000Z</updated>
-        <summary type="html"><![CDATA[YTL AI Labs previously launched ILMUchat, the AI assistant made using the ILMU LLM. Today, the company launched another AI-powered tool based on the same underlying LLM. It’s called Cikgu ILMU, and depending on perspective, it’s both a self-explanatory name, as well as a counterintuitive one at the same time. Rather than teachers, Cikgu ILMU […]
-The post YTL AI Labs Launches Cikgu ILMU To Support Children’s Learning appeared first on Lowyat.NET.]]></summary>
-        <author>
-            <name>Ian Chee</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[AI Is Exposing Problems Security Has Lived With for Years]]></title>
-        <id>https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years</id>
-        <link href="https://www.darkreading.com/cyber-risk/ai-is-exposing-problems-security-has-lived-with-for-years"/>
-        <updated>2026-11-25T14:06:06.000Z</updated>
-        <summary type="html"><![CDATA[At Cyber Week 2026, conversations centered on how AI is cutting the time security teams have to respond to threats and exposing gaps in how organizations detect and fix risks.]]></summary>
-        <author>
-            <name>Tom Findling</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Latin America Sees Cyberattacks on Ports, Pipelines &amp; Manufacturing]]></title>
-        <id>https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing</id>
-        <link href="https://www.darkreading.com/cyberattacks-data-breaches/latin-america-cyberattacks-ports-pipelines-manufacturing"/>
-        <updated>2026-11-25T14:00:00.000Z</updated>
-        <summary type="html"><![CDATA[From the Port of Santos in Brazil to a pipeline in Argentina, cyberattacks are increasingly affecting industrial systems throughout the region.]]></summary>
-        <author>
-            <name>Robert Lemos</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Hackers Exploit Two GeoServer Flaws as Researchers Warn of Unauthenticated RCE Chains]]></title>
-        <id>https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html</id>
-        <link href="https://thehackernews.com/2026/11/hackers-exploit-two-geoserver-flaws-as.html"/>
-        <updated>2026-11-25T12:48:54.000Z</updated>
-        <summary type="html"><![CDATA[Threat actors are actively exploiting two newly patched security flaws in GeoServer, according to watchTowr.
-
-The vulnerabilities in question are CVE-2026-120705 and CVE-2026-129243, details of which are below -
-
-
-  CVE-2026-120705 (CVSS score: 8.6) - An arbitrary file read vulnerability that could enable an attacker to access local text files readable by the GeoServer process or fetch]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[U.S. Treasury's Financial Crimes Agency Takes Some Systems Offline After Cyber Intrusion]]></title>
-        <id>https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html</id>
-        <link href="https://thehackernews.com/2026/11/us-treasurys-fincen-takes-some-systems.html"/>
-        <updated>2026-11-25T12:30:08.000Z</updated>
-        <summary type="html"><![CDATA[The U.S. Treasury Department's Financial Crimes Enforcement Network (FinCEN) has been hit by a cybersecurity incident that resulted in "unauthorized access to a limited subset of its systems," the bureau said on Tuesday. As a precaution, it has taken some systems offline.
-
-The bureau collects suspicious activity reports and other Bank Secrecy Act (BSA) filings from banks and other financial]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Credential Remediation Is Slow When You Don’t Know What Will Break]]></title>
-        <id>https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html</id>
-        <link href="https://thehackernews.com/2026/11/credential-remediation-is-slow-when-you.html"/>
-        <updated>2026-11-25T11:51:48.000Z</updated>
-        <summary type="html"><![CDATA[TL;DR
-
-
-  More than 64% still valid after four years: GitGuardian’s State of Secrets Sprawl 2026 found that most valid secrets discovered in 2022 still worked in January 2026, because teams stall on what a revoke will break.
-  Validity-only triage misses 46% of critical secrets: Prioritize by impact instead, weighing what a credential can access and whether it leaked publicly, and update the]]></summary>
-        <author>
-            <name>info@thehackernews.com (The Hacker News)</name>
-        </author>
-    </entry>
-    <entry>
-        <title type="html"><![CDATA[Drupal Fail2Install Exploit Details Emerge as Critical RCE Flaw Faces Active Exploitation]]></title>
-        <id>https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html</id>
-        <link href="https://thehackernews.com/2026/11/drupal-fail2install-exploit-details.html"/>
-        <updated>2026-11-25T11:23:26.000Z</updated>
-        <summary type="html"><![CDATA[The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday added a critical flaw impacting Drupal to its Known Exploited Vulnerabilities (KEV) catalog, requiring federal agencies to apply the fixes by November 27, 2026.
-
-The vulnerability, tracked as CVE-2026-132165 aka Fail2Install (CVSS score: 9.8), is a case of remote code execution (RCE) impacting Drupal core.
-
-"Drupal Core]]></summary>
         <author>
             <name>info@thehackernews.com (The Hacker News)</name>
         </author>
