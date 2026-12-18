@@ -19294,6 +19294,262 @@
       "siteUrl": "https://thehackernews.com",
       "articles": [
         {
+          "id": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.\n\nLiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those",
+          "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
+          "publishedOn": "2026-12-18T12:02:23.000Z",
+          "wordCount": null,
+          "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEidM1EXEroggAfv5qoMRqakyPzZAs6SxlWH9R90GIgFJ76QtEuDE_d0N96THDM7BLcrSyidjVPPPLiRNY2BQXStmzeoKrbQD1gh71tNihQRCXDhtqfRDNVAVCllcTRoZwxO33IR1TDr42PbAsgjoY6mQF8fHZAgWTMxAbgOINNW-Z-Je6o8nyV0UeWHMLw/s1600/litellm.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.\n\nIt's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026.\n\n\"The July and December infrastructure point to the",
+          "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
+          "publishedOn": "2026-12-18T11:37:38.000Z",
+          "wordCount": null,
+          "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinzBV77rVm5FkwzWPCOi231Khmdi__H6VAY5B0My_U4sWQwKKplS_HZf21xohji32tZbQBv04S1m111iKUjeu9yXjnviAJqVnBpCA-o_QB7SHHD59AM0fsJ4AOBOZQ2M3ihQsn6Y0LCC-NYSbIqcsZ_TBRxEKg8sxu03zwc_QtjGZicTZho-E0Ri8FCQDf/s1600/iran-cbc.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.\n\nThe controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And",
+          "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
+          "publishedOn": "2026-12-18T11:25:19.000Z",
+          "wordCount": null,
+          "title": "How to Prove Your AI Guardrails Stop Real Attacks",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhrXPm3sfB1ieb40ruTcw59ZDlugiSk1GXQxeNAc-QhHnkM9O5G3GqoMyL7rEHjHRJpi29NKZech5uHGSixXYwtjgXorrJ_dtYcLEW-kbj8lP7C4JhkPmNT6dW6r5-KgltyQMWtp-Q7QvuMc-VoHdIQvqZVr8355JJ93a4xEH7TTswUJKyc3_lx2Q4CBhU/s1600/picus-main.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.\n\nTwo of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations.\n\nThe fixes are in versions 9.2.17 and 10.2.2, released on",
+          "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
+          "publishedOn": "2026-12-18T11:13:35.000Z",
+          "wordCount": null,
+          "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhftNx9aqTa_S2zEbQtAj6kpYvqkEalb-koI4bxXEaU-rjnBwdu06tpTUH1L50wa3enzGf-Rq6toVbTtslEKBfQ5sYRTHfkRVZXUWyXTibt1pxEGssdJgqlrmAc_vhP099obNlcvPHWhFYFvSFcAwLB8Q4-IgtJcPCjbIERRKaaeL17XhyphenhyphenE8REd3Enn3w0/s1600/apache-traffic.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in",
+          "link": "https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html",
+          "publishedOn": "2026-12-18T08:56:08.000Z",
+          "wordCount": null,
+          "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgadBeBfpJcI_A3-4oKb_nEPO5_l5w3Tn5rm4vo234lwCWjFbo0LD_YEpDFRA-LYgAWQkkW94HaTzZexeZ83uJEFnKyYjXUsX8C-IZAla1CSL6uS_Uv1HJ3DdRTdaPT-My7OHSpOGQ8ObZpt20NgmCARMyY_dsfIX-ruTK0C-BGCzHvBUWKYBtFL7LxFpBw/s1600/ping-drupal.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "An attacker used a stolen developer token to push unreviewed code to one of 1Password's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday.\n\nThe company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded.\n\nThe company disclosed the theft on",
+          "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+          "publishedOn": "2026-12-18T06:04:58.000Z",
+          "wordCount": null,
+          "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRgiJ31s_mFRow_oefACK3zkL8DMPMtD9kkcgQnfRGXzIoE-B7Xls8CzWefpbnQdOkMjvJwfLBO7nJgqk_QgoJeZF_1cenZswlpuStQPq5YdDl2vi_FdWCZAbuO6CbKVATzbW3j5w_v3oahc1WSG0twk00J4jvgfyKkxxpdMhmMfskEJwIesiaaQq4fH4/s1600/1PASS.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week.\n\nBoth are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is",
+          "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+          "publishedOn": "2026-12-18T06:00:54.000Z",
+          "wordCount": null,
+          "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimgBem7SHlGWmeiqhEBWr414io5nzOYpwmHbHd8UP9CiioFv0tKd_D07RUXMSaooicsCCrZ3LMv1EPKldGvW7-cMrEuKKcV8-pHTEVvah5hgbAq2OROt6eRxA6kKc_M2Bf2tF-JCFhM-Fe_2eD7B6gF-UdofVU8_ieeMHGCT224L_wAv2mwXOfs_MggVg/s1600/cp.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.\n\nTracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code.\n\n\"",
+          "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+          "publishedOn": "2026-12-18T05:21:43.000Z",
+          "wordCount": null,
+          "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgcJ8ypOYeo6lACE6nPmlJg-Y4CI51o3FsCUnKNppUcoLOIEvBxjCNkPi6ccGybwRi0tT26lotpHr1QFbqm74wtsYc7UeFfBQFk-08PgGKGthPOk0pBKFnbT0T8AAcfKpG0KBisueErFcu5TwKjZQoZ1cN6y01YYFZGq5OJDlbGlxTSXU7tpNpR4N64-IpP/s1600/servicenow-ai.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.\n\nThe vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API.\n\n\"The management console REST API of SonicWall SMA 1000 Series appliances",
+          "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+          "publishedOn": "2026-12-18T05:21:26.000Z",
+          "wordCount": null,
+          "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcqHX1P09VevLqWKIONCkdJwc3Bf-TqlEAvOkLlFQdi4EFg1ql9nEZcKtoTwSrrMLO5rVRVE2Buu9GX7DzxIW9C7HHpIOyFn3PsUMwX_zKtzAR6KrSQ54M5ov1j-pr8iw0W_Q-q3Pb6Sd7sOCddc7q59se5NLFki-IN0Pn5k4QvgsopVyLFgSK3zPqt-x1/s1600/sonicwall-flaws.png"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+          "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+          "publishedOn": "2026-12-18T05:18:19.000Z",
+          "wordCount": null,
+          "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0m0O_3vZbG-BtOTGRibAnWhkTWs3OlIXkcY3n6rVhVzDGgHYxklvb-bq8fhZ8j2H60yL5nAibG4bKwu2HD1HVGJo6Foscb-O_Dl95wjUoJ6IneTJATQocVpehyphenhyphenuyibC5dC4AWRm3aLnpNQLK-j_n3XEeUXy3jnPma7Xp1DY4fYxyOt9SlOpaffkIB86on/s1600/vmware-flaws.png"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed.\n\nOne privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server.\n\nThe project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart",
+          "link": "https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html",
+          "publishedOn": "2026-12-17T19:48:21.000Z",
+          "wordCount": null,
+          "title": "Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi25QxuaHQLVzWkPDwq2QjzHclp3M81zXrTNo72C3OTjoXe5CcTK9O5T8SboVKnrdkhLfhO-lIKaHAi-NIwAR0BmfEHP73ABs5n9HD94_3IkTrZav5N_4n1qdX22k43Ayr6oEbQ-27Dg5N7ldAfP_m9SFYEgIeO1f9quceom3QKwd_7V68MkW_IlMtyM-s/s1600/nodejs-rce.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things.\n\nWhat's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off.",
+          "link": "https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html",
+          "publishedOn": "2026-12-17T18:55:47.000Z",
+          "wordCount": null,
+          "title": "ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7Z6SCqJVoA-f_DEmWLBSgke6Yy0TZB1LtUZKK6sbZCZwkqbt64WWYWZtmt6T3aO6GQ50lATBv_VvNoQv65F0atZ-bea439drBQOPC8kQXst-19TE213F5QtDvffI6U3ZcfL-5mas0wAGoRtzHnYXPN3dEAaFhypIr-aeVsGL_SoUwF34oSy7_5kvOv-HO/s1600/recap-2026.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today.\n\nWhere a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been",
+          "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+          "publishedOn": "2026-12-17T14:55:00.000Z",
+          "wordCount": null,
+          "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj7QWWGqVzgF1nnUysosOC70rkq1t7ofPa8FucF11EyTyp0gZjR0SnWL8nNr4wrVlVG5by0V7kLjEAjudyY9mu-3S9autb4snU0Pc3zljimFyNo6C-gkd3ntz6RoLi8-FlFlHScYQPr6N8L4idMn_5VrQO7KUGstBMxn_WE2tuEih8k-jFXVubRwQzN0ogO/s1600/php-rces.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction.\n\nAt the heart of the attack lie AI agent skills,",
+          "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+          "publishedOn": "2026-12-17T14:49:19.000Z",
+          "wordCount": null,
+          "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg756FCPOe04NWkn2HeBE-gXHkflhFGY7IyugfkgoAlxp68-LUQQrjiE1NDrMpcLzyvswW2drO8kNpCGrijuXEpIghqe0iPu6uztoep9EghsXRqTcPr6U9mR7B6VSC-eQD2CkS_TPO-8gpUCOY8TlIM7nUoikXpFc94V9fpVXEclrSJ10eHSquP6IDnM0FP/s1600/skill.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A new algorithm for breaking elliptic curve cryptography, the signature math that secures Bitcoin, Ethereum, and much else online, went public this week.\n\nIts author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach.\n\nEthereum's developers are",
+          "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+          "publishedOn": "2026-12-17T14:24:20.000Z",
+          "wordCount": null,
+          "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgRrxBEA9hTvYxOucT0dWqiUmJnPm3a-q_xhekcBU6BsK0AKmOcvFpbGHKS3b0obregRpSI6H3hvC3o40223PYbOr2vWhHG1DqSfiMoCJh-o8QS829PWYuR924PAtlkvqeC4ulfsQlXqZ30mkZVZ7D7x1t1Aox3InVVN7IpE48DqGNXgrwUzX51qZS2hjA/s1600/crypto.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app.\n\nResearchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru, and say Tencent fixed the underlying flaws in October.\n\nCandiru is an Israeli company that sells",
+          "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+          "publishedOn": "2026-12-17T13:51:19.000Z",
+          "wordCount": null,
+          "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgNMW-beVII0kTPHxj2akIKs61ym1efpm7LdG3nnn-2EXtRdM76IAvuwpzR0LQQU1k4dsPzLdZJ_nv4Vu-I6VeEbBibl5ZjFYzdzjYLY90Y8BryPPZJP3erA5NMLKR04VC4ePcPBfFqMtuPno5sY5ld4kh8GRzKFhvgeszob-odDUTf7AMx58xbXjluTVU/s1600/wechat-exploit.png"
+        },
+        {
           "id": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
           "author": "info@thehackernews.com (The Hacker News)",
           "description": "Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN).\n\n\"It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap,\" Reflectiz security researcher Or Sahar said. \"The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval.",
@@ -21052,214 +21308,6 @@
             "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
           },
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDD6BdNH7e2q5jexDQ9WE-T-hPAQsYtBrNnGBKgXv1ycsAAiVN-z_nnAZBbB-nMR5ZUKg5eBqjjWFZVNdh9EGuXwZ4Ejte0DXrW4eaVNoCjZlV49XWsu51RIvWi7HtviL7amVWF4kLk8ZfxZmH0g3HoZ0d3E0lgGwHLgCrmxHGFpY31BnSvxQo3C0bImTF/s1600/ACRONIS-CPANEL.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.\n\nThe bug, tracked as CVE-2026-139281, is rated 9.1 out of 10 by Red Hat and requires no credentials or user interaction. It comes into play only where fragmented IPv6 traffic reaches a vulnerable kernel.",
-          "link": "https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html",
-          "publishedOn": "2026-12-03T18:23:43.000Z",
-          "wordCount": null,
-          "title": "Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyzkqit10wnjIYN9r2jj3RvuNP8d3isRXMgr9nPD-ZHV4W_5vCTzlNQkaQsAhR06lHw_YlmKeO0KqY0oGn7DHRFMRo-6CHfN5W__7a-SvOr-c5lvNoRphlpAEyIgqcy3Ba29CZbhwMa5KtaMEDqhd0KmKqb_yITC88XTz5cXPoA8c-l07zKmZ1HXw2_ds/s1600/linux-hack.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "It takes months to build trust with a business. It takes a few minutes for a bot to find a vulnerable server. Criminals are making money at both speeds, and this week's stories show just how differently they go about it.\n\nSome are using AI to collect and sort stolen credentials. Others are hiding malicious code in places few people think to check. Even security checks are being used as bait,",
-          "link": "https://thehackernews.com/2026/12/threatsday-ai-attacks-hit-100-firms-gpu.html",
-          "publishedOn": "2026-12-03T17:45:35.000Z",
-          "wordCount": null,
-          "title": "ThreatsDay: AI Attacks Hit 100+ Firms, GPU Root Exploit, Hackers Hack Hackers + 17 More Stories",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhhtVfNUl91zB3QEu8A2vK-bLtDmIVSYtumiIGKH2HmMY4albxVGbd4rOYpZ7BTpFHpIylel6YUHN-DcSLJlrLD9a6_LdKPm6qYZ-FbMAGLHJcbeAGli2vE3apXn1xIh5FGtWWyTdNLL3sHLWRsUGnNmykfNnH4mQW2MYJ0DD3PUKBLySs4SugiNAGUBKBX/s1600/threatsday-dec.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A critical flaw in CODESYS Control, the runtime software used in programmable logic controllers (PLCs) from many manufacturers, allows an attacker to run code on a controller without a password and without user action.\n\nThe one requirement is network access to the controller's online services, the interface used to program and manage it.\n\nThirteen of the 26 affected products have a fixed version",
-          "link": "https://thehackernews.com/2026/12/critical-codesys-flaw-lets-hackers-take.html",
-          "publishedOn": "2026-12-03T17:43:10.000Z",
-          "wordCount": null,
-          "title": "Critical CODESYS Flaw Lets Hackers Take Over Industrial Controllers Without a Password",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEix8Ig7r0TqBGEuWxq9zvl9R_J_6uk11m1PtHoA8dUTyszn_U7G7rrWmvfdeKln900CYbjGFh_oJ4KFr_YObq87Ype9_9uA0SMA-FRJO31xec54M6nrzdK901ZFRlE6y6751ohY3J5wfxz2oEmPVGP2ckobpP0Sh5mRlbfAUyrpJaPHvXgzqkmYoP9MpQY/s1600/plc2shell.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "An \"active and evolving\" campaign targeting the Python Package Index (PyPI) repository has been found to employ a novel technique dubbed DevGating that uses the victim's Python dependencies as a key to unlock the payload.\n\nThe campaign, according to Island, has been active since September 25, 2026, and spans four waves and eight packages, with the attacker progressively iterating its evasion",
-          "link": "https://thehackernews.com/2026/12/8-malicious-pypi-packages-use-python.html",
-          "publishedOn": "2026-12-03T17:24:41.000Z",
-          "wordCount": null,
-          "title": "8 Malicious PyPI Packages Use Python Dependencies as Keys to Unlock Hidden Malware",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgjsKZXZf1fBFdpwOjOmxFOto4WQ2oR_dMCxfX7A4q2E8F718AOsm-afRDHWZIDVlYKrFBsGtwDsYe7UUtfOHxF5VhaFxkKq4XlRwBIudqUeESVOOIL_y9DVp8wLcUDX-opYZczM_dAMGnHZsqLKVqm2X4WomHof2gks_3Isn557fZYrZCScVDDXjYsphHM/s1600/pypi.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Malicious MCP servers on GitHub run a stealer and a clipboard hijacker on Windows the moment an AI coding agent starts them, the application-security firm Apiiro reported last week.\n\nThe servers pose as tools for the Lighter and Aster crypto exchanges, and a user has to clone one from GitHub and point an agent such as Claude, Cursor, or Cline at it before it runs. In an isolated test, the",
-          "link": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
-          "publishedOn": "2026-12-03T17:04:49.000Z",
-          "wordCount": null,
-          "title": "Fake MCP Servers on GitHub Target Claude and Cursor Users with Crypto-Stealing Malware",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPXboQzgJndDBASR9_y_dpp9gVyWZ4H8SymCSkjDVfuS0Oflz5YRkEjrqNewUTt6_K6qNlrFrxxhosUaMCwz_s2wEp4VViPAyyPpi5mjYouV_0YaHGBwRGux7RtUn5hnflQ3hkDKOCZn4odU6fWKdtgFh1PRLi2dgMSwLuOpx4NcJwQZQzZQ3wsQ1Uxwk/s1600/mcp-ai.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.\n\n\"Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a",
-          "link": "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
-          "publishedOn": "2026-12-03T14:13:09.000Z",
-          "wordCount": null,
-          "title": "Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3WzYoVcQRKRALMfy8PnWRc45Z4SZ14c5PUr3Pb6TzZgFQKknKziqr9ze599ulyzqE_2VBa3Z2tsF0_N_9VZ8wrVSNX3ClctZywlbairoI8gErUej-JVi5wmZhlLknapHs_LmmdiU2HQN7oYwDekp-6hXOr_9GeBdPvQjcODWIJnP-vXfenqhQtTbl1mrq/s1600/firms.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover.\n\nAttackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale.\n\nEven organizations using phishing-resistant MFA can",
-          "link": "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
-          "publishedOn": "2026-12-03T12:34:55.000Z",
-          "wordCount": null,
-          "title": "How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgmz0DxsvHGpt8NCkvrRmF9Yl7UEnR1us6AyW67cBUnGFaT_gZFe03UfsXeb7WB-uR1ol03Tej61aeAeXmDXB_G2w5ab-8fON6L2ZN0CgxBSLslGfWgYHp7BNpL-eFkRCfMkmnK9b641-jKWpcggZgiYEkYVVB9V-I-7cOn00a_eLOk6pn644AebNDYTdg/s1600/codes.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then.\n\nToday, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point",
-          "link": "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
-          "publishedOn": "2026-12-03T12:03:32.000Z",
-          "wordCount": null,
-          "title": "Patches Take Weeks, Here's What to Do Until Then",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHmf_T2kHgojmro9wbhd56yDlNSrjFCupyCTJ3XtO4L6B1TpNXXUIhNFyS_TBxyKV6nq6E3I-MNYsl-QAL-AIi_7JRRemx7EojAnWReCo9WZUILb4Jxz69fjQI0chjQ0b6EcRml6cztWE92dCGOaxb19WbR4WNEweeAgBzrBA4SXpyUjHl6jRWnUJh_As/s1600/picus.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHmf_T2kHgojmro9wbhd56yDlNSrjFCupyCTJ3XtO4L6B1TpNXXUIhNFyS_TBxyKV6nq6E3I-MNYsl-QAL-AIi_7JRRemx7EojAnWReCo9WZUILb4Jxz69fjQI0chjQ0b6EcRml6cztWE92dCGOaxb19WbR4WNEweeAgBzrBA4SXpyUjHl6jRWnUJh_As/s1600/picus.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.\n\nThe flaw, tracked as CVE-2026-137330 and named vBulletin2Shell, was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have",
-          "link": "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
-          "publishedOn": "2026-12-03T09:33:45.000Z",
-          "wordCount": null,
-          "title": "Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3apRNyYb2cMBgnQafGkG3Oh2wKZJhXG1AwHGS6XWck6pPGKIUdPXSrXJL6DVTdUZyc8-bBoaHwJPVlrQPsDDYDA-7WuQ3kvVNR2josD3T-3QNkYMVtrpmAKyJ6JqxwMhRDX61FVyiPGTcAcak1oJjeFAT3ny2wz2-ZdZoCWuAVM51EvZqJbPfLwDhAGo/s1600/vbulletin.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials.\n\n\"In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies,",
-          "link": "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html",
-          "publishedOn": "2026-12-03T08:56:46.000Z",
-          "wordCount": null,
-          "title": "Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjAXfwWAk-QjLC3-8FMnL09cIHWm3Hjr7tMfDDrIxW_s2PuiLg8bUVH6HhvisSETLUiHGUtpO3q00H-JbSvehjL74HtkL32rtF_cgt6WO_y1mLjib2Ce6ykBmZXvwM1bhcu6ksHbv2wnFEigzuLf3ANdwbQMjeqUhXmAwxlxxoqtZNhQkU0sWvIeZFV3fY5/s1600/Perplexity-ai.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "The U.S. National Security Agency yesterday told the owners, operators, and vendors of National Security Systems (NSS) to accelerate their transition to post-quantum cryptography immediately.\n\nFrontier AI companies have privately disclosed discoveries that affect the security of some cryptographic systems in use today, the agency said, calling the development \"a significant threat to",
-          "link": "https://thehackernews.com/2026/12/nsa-urges-immediate-post-quantum.html",
-          "publishedOn": "2026-12-03T07:03:36.000Z",
-          "wordCount": null,
-          "title": "NSA Urges Immediate Post-Quantum Migration After Undisclosed AI Cryptography Discoveries",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDZJVNwZN3up4JMVl8DkpLz0hYj_iebr6J4am14ryyyWWiFLihY2M_2QpHygQ3XMao68MPO-wzjIzyZlua1e88JG1UQJHNoezfJ1sT1atx9sNTK2NDneCXbRZ3c1gvG4FiizP8BTRDb5OTwtjCt1iwKZpchGIRRQVSemypxBPISWZkn5Hrg0I2Dt2iAUo/s1600/nsa.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.\n\nThe vulnerability, tracked as CVE-2026-136858, carries a CVSS score of 9.1 out of a maximum of 10.0.\n\n\"If exploited, this vulnerability may allow an unauthenticated attacker who can reach a TeamCity server",
-          "link": "https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html",
-          "publishedOn": "2026-12-03T06:44:42.000Z",
-          "wordCount": null,
-          "title": "Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjz053Z0j1HYC3U-JjMjpcBPw3dwvu6Rxw5xCzBEP4dwm9gXC2z0POpJ3amAYFi7vByABF6d-JdnNHu7mHjZOHx_UPvqxQEoKva9ncXlynDcCwQu1HHyhxXQvS5uejhDMiy3ZpPM5Q_QLZAKWsnCzzj6q2Lb_Bz1AATxCjXIM9JFsktjwgW2NdIu81qX5T4/s1600/teamcity.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A pro-Iranian group has been linked to a \"sustained campaign\" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S. and the U.K.\n\nThe activity has been attributed to a temporary state-backed threat cluster Palo Alto Networks Unit 42 tracks as TGR-STA-1128, which is also known as Bauxite, Cyber Av3ngers, GreenJuliett, Hydro",
-          "link": "https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html",
-          "publishedOn": "2026-12-03T05:44:47.000Z",
-          "wordCount": null,
-          "title": "Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi04wGsOJTMIwKTOmQH5by1t0x9TzcdnaQ6X6eYV332OTXq7HI5GbANSatMxd73imbuFQsIFFY0epLe4_3ePSzAYbTM6WoAHWrgBJs5kAMuHWua3M-HcD_N21k5KcC2xB_wAwP15R9WV4KEGasR5SYKxOyUPmhcqBpuEAexCTg4FyngLQSXov-ajiwVufKk/s1600/iran-hackers.png"
         }
       ]
     },
@@ -21268,6 +21316,106 @@
       "feedUrl": "https://www.lowyat.net/feed/",
       "siteUrl": "https://www.lowyat.net",
       "articles": [
+        {
+          "id": "https://www.lowyat.net/?p=411949",
+          "author": "Heirul Kamel",
+          "description": "Prime Minister Datuk Seri Anwar Ibrahim has ordered security agencies to strengthen Malaysia’s cyber defences following a wave of cyberattacks targeting government agencies, financial institutions and private companies. He said the attacks were difficult to trace to their actual origins, with Ukraine among the locations identified as a possible source. Speaking to reporters earlier today, […]\nThe post Anwar: Cyberattacks Target Govt Agencies, Banks And Private Firms; Ukraine Among Possible Origins appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411949/anwar-cyberattacks-govt-agencies/",
+          "publishedOn": "2026-12-18T10:02:05.000Z",
+          "wordCount": 13295,
+          "title": "Anwar: Cyberattacks Target Govt Agencies, Banks And Private Firms; Ukraine Among Possible Origins",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/cyberattack-pexels-sora-shimazaki-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411940",
+          "author": "John Law",
+          "description": "A developer and modder who goes by the handle “wildbiftek” recently released an open-source mode that allows NVIDIA’s DLSS 5 neural rendering models to run on the Neural Processing Unit (NPU) of the Qualcomm Snapdragon X2 Elite processor. This is in contrast of letting the feature run on the chipset’s own Adreno integrated graphics, which […]\nThe post Developer Transforms Snapdragon X2 Elite NPU Into DLSS 5 Neural Renderer appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411940/developer-transforms-snapdragon-x2-elite-npu-into-dlss-5-neural-renderer/",
+          "publishedOn": "2026-12-18T09:40:51.000Z",
+          "wordCount": 13274,
+          "title": "Developer Transforms Snapdragon X2 Elite NPU Into DLSS 5 Neural Renderer",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/DLSS-5-Mod-Snapdragon-NPU-2.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411934",
+          "author": "Nurul Kamil",
+          "description": "Since its inception, Google Search has allowed users to freely look things up on the Internet without needing an account. But now, it looks like that is changing. Those using the search engine may find that they can only access a few pages of search results before they are prompted to sign into their Google […]\nThe post Google Now Limits Search Results Unless You Sign In appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411934/google-search-results-sign-in/",
+          "publishedOn": "2026-12-18T08:40:47.000Z",
+          "wordCount": 13252,
+          "title": "Google Now Limits Search Results Unless You Sign In",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/google-search-sign-in-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411929",
+          "author": "John Law",
+          "description": "The existence of two more Intel Nova Lake CPUs has seemingly made their way onto the online repository, Geekbench. This time, the site details a Core Ultra 7 4850K and Core Ultra 5 4650KF. Both Nova Lake CPUs have reportedly been tested on Geekbench 7. The Core Ultra 7 4850K is a 24-core processor, sporting […]\nThe post Intel Nova Lake Core Ultra 7 4850K and Ultra 5 4650KF Confirmed On Geekbench appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411929/intel-nova-lake-core-ultra-7-4850k-and-ultra-5-4650kf-confirmed-on-geekbench/",
+          "publishedOn": "2026-12-18T07:40:13.000Z",
+          "wordCount": 13286,
+          "title": "Intel Nova Lake Core Ultra 7 4850K and Ultra 5 4650KF Confirmed On Geekbench",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/07/Intel-Core-Ultra-Series-4-Nova-Lake-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411787",
+          "author": "Nurul Kamil",
+          "description": "By now, XPPen is one of the more familiar names when it comes to tools for digital artists. One of its latest products, the Magic Pro 13, is a tablet designed for artistic purposes. Created with versatility and flexibility in mind, the device can swap between two modes, allowing it to serve as a standalone […]\nThe post XPPen Magic Pro 13 Review: Bridging Two Worlds appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411787/xppen-magic-pro-13-review/",
+          "publishedOn": "2026-12-18T07:06:31.000Z",
+          "wordCount": 14290,
+          "title": "XPPen Magic Pro 13 Review: Bridging Two Worlds",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/xppen-magic-pro-13-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411917",
+          "author": "Ian Chee",
+          "description": "ASUS has announced the UGen Intel Arc Pro B65 Super 32GB graphics card. But this is not a conventional graphics card that you’re probably thinking of, as this one is made for local AI workloads rather than gaming.  The company says that it is the first add-in board (AIB) partner to sell the graphics card […]\nThe post ASUS Announces UGen Intel Arc Pro B65 Super 32GB Graphics Card appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411917/asus-ugen-intel-arc-pro-b65-super-32gb/",
+          "publishedOn": "2026-12-18T05:43:03.000Z",
+          "wordCount": 13212,
+          "title": "ASUS Announces UGen Intel Arc Pro B65 Super 32GB Graphics Card",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/ASUS-UGen-IntelArc-Pro-B65-Super-32G.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411918",
+          "author": "Nurul Kamil",
+          "description": "If the rumour mill is to be trusted, Samsung’s 2027 foldable lineup is going to be pretty stacked, with the Galaxy Z TriFold getting a successor. Ahead of any official announcements, details on this Galaxy Z TriFold 2 have begun to emerge, offering an idea of what prospective buyers can expect from the device. According […]\nThe post Samsung Galaxy Z TriFold 2 Reportedly Getting A Bigger Display, Inward-Folding Design appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411918/samsung-galaxy-z-trifold-2-display/",
+          "publishedOn": "2026-12-18T05:06:07.000Z",
+          "wordCount": 13366,
+          "title": "Samsung Galaxy Z TriFold 2 Reportedly Getting A Bigger Display, Inward-Folding Design",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2025/12/samsung-galaxy-z-trifold-finally-official-5.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411911",
+          "author": "John Law",
+          "description": "AMD’s upcoming Ryzen AI 500 Series, codenamed Medusa Point, may have just broken cover ahead of CES 2027. As with every rusty pipe bursting several leaks ahead of a major event, the details of this alleged APU have popped up on Geekbench. The alleged Medusa Point CPU is listed as an “AMD Eng Sample”, and […]\nThe post Alleged 22-Core AMD Ryzen AI 500 Medusa Point Mobile CPU Appears Online appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411911/alleged-22-core-amd-ryzen-ai-500-medusa-point-mobile-cpu-appears-online/",
+          "publishedOn": "2026-12-18T04:01:32.000Z",
+          "wordCount": 6826,
+          "title": "Alleged 22-Core AMD Ryzen AI 500 Medusa Point Mobile CPU Appears Online",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/07/AMD-Ryzen-AI-Stock-Photo-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411889",
+          "author": "Nurul Kamil",
+          "description": "By now, you’ve probably heard that TNG Digital will introduce a 0.5% Merchant Discount Rate (MDR) for merchants accepting payments through TNG eWallet from 1 January 2027. Ahead of its implementation, the company has decided to offer more information on the fee to assuage some concerns and clear up any misconceptions surrounding it. To start, […]\nThe post TNG Digital Clarifies 0.5% MDR Charge; Depends On QR Provider, Not The Payment App appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411889/tng-digital-clarifies-mdr-charge/",
+          "publishedOn": "2026-12-18T03:54:51.000Z",
+          "wordCount": 13652,
+          "title": "TNG Digital Clarifies 0.5% MDR Charge; Depends On QR Provider, Not The Payment App",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/tng-digital-mdr-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=411888",
+          "author": "Heirul Kamel",
+          "description": "DJI has launched the Osmo Mobile 9 in Hong Kong, introducing a new generation of its smartphone gimbal with improved subject tracking and several usability enhancements. The device is also launching in China, with its Hong Kong availability marking its first appearance outside the mainland market. Compared with the Osmo Mobile 8, the new model […]\nThe post DJI Osmo Mobile 9 Launches In Hong Kong appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/411888/dji-osmo-mobile-9-launch-hong-kong/",
+          "publishedOn": "2026-12-18T03:36:17.000Z",
+          "wordCount": 13425,
+          "title": "DJI Osmo Mobile 9 Launches In Hong Kong",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/dji-osmo-mobile-9-launch-hong-kong_03.webp"
+        },
         {
           "id": "https://www.lowyat.net/?p=411874",
           "author": "Nurul Kamil",
@@ -22357,76 +22505,6 @@
           "wordCount": 13234,
           "title": "Maybank: MAE App Now Lets You Update Some Personal Details",
           "imageUrl": "https://www.lowyat.net/wp-content/uploads/2025/11/maybank-mae-5th-anniversary_01.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=410828",
-          "author": "Heirul Kamel",
-          "description": "Singapore-based data centre operator DayOne Data Centers is terminating its contracts with Speedmatrix, the Malaysian unit of Megaspeed, following the latter’s involvement in an ongoing NVIDIA AI chip-smuggling controversy. According to The Edge Malaysia, citing people familiar with the matter, DayOne reportedly informed its lenders on 24 November that it was cutting ties with Speedmatrix, […]\nThe post DayOne Reportedly Cut Ties With Speedmatrix appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/410828/dayone-cut-ties-with-speedmatrix/",
-          "publishedOn": "2026-12-03T06:17:31.000Z",
-          "wordCount": 13226,
-          "title": "DayOne Reportedly Cut Ties With Speedmatrix",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/04/DayOne-Data-Centre-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=410825",
-          "author": "Ian Chee",
-          "description": "It was previously announced that tickets for the East Coast Rail Link (ECRL) would go on sale starting mid-November. That window has passed, but there is now a new date from which you can buy tickets for the train. According to Bernama, this is 5 December. Commercial operations will still commence on 12 December as […]\nThe post ECRL Tickets Go On Sale Starting 5 December appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/410825/ecrl-tickets-sale-starting-5-december/",
-          "publishedOn": "2026-12-03T05:35:42.000Z",
-          "wordCount": 13228,
-          "title": "ECRL Tickets Go On Sale Starting 5 December",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/04/mpay-ecrl-open-payment-system-3.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=410802",
-          "author": "Heirul Kamel",
-          "description": "Honda Malaysia has officially introduced the updated Civic e:HEV RS, bringing its S+ Shift technology alongside several equipment and safety enhancements. The technology, which was first introduced with the new-generation Prelude, is designed to simulate the sound, feel and rhythm of conventional gear changes in Honda’s hybrid vehicles. The updated Civic is also among the […]\nThe post Honda Civic e:HEV RS With S+ Shift Technology Launches In Malaysia appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/410802/honda-civic-ehev-rs-s-shift-launch/",
-          "publishedOn": "2026-12-03T04:22:49.000Z",
-          "wordCount": 13433,
-          "title": "Honda Civic e:HEV RS With S+ Shift Technology Launches In Malaysia",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/honda-civic-e-hev-rs-s-shift-launch_01.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=410803",
-          "author": "Nurul Kamil",
-          "description": "Samsung has announced that it already started rolling out the One UI 9 Watch update for the Galaxy Watch8 lineup. With this update, owners of last year’s smartwatch models can access the advanced health features launched with this generation of Samsung wearables. These include tools like Vitals, Heart Health Score, Daily Cardio Load, and Fitness […]\nThe post Samsung Galaxy Watch8 Series Gets Advanced Health Features With One UI 9 Watch Update appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/410803/samsung-galaxy-watch8-one-ui-9-watch/",
-          "publishedOn": "2026-12-03T04:13:02.000Z",
-          "wordCount": 13354,
-          "title": "Samsung Galaxy Watch8 Series Gets Advanced Health Features With One UI 9 Watch Update",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/samsung-one-ui-9-watch-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=410797",
-          "author": "Ian Chee",
-          "description": "It’s been six years since Apple first introduced Apple Car Key as part of the iOS 14 reveal. While it was first demoed with a BMW 5-Series back then, the feature has expanded at a slow and steady pace. Emphasis on slow, perhaps, as a brand as prolific as Toyota only pretty recently got support […]\nThe post Honda Vehicles Could Soon Get Apple Car Key Support appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/410797/honda-soon-get-apple-car-key-support/",
-          "publishedOn": "2026-12-03T03:21:14.000Z",
-          "wordCount": 13261,
-          "title": "Honda Vehicles Could Soon Get Apple Car Key Support",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2021/06/Apple-Wallet-UWB-Support-Car-Keys-iOS-15-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=410795",
-          "author": "Nurul Kamil",
-          "description": "The iPhone Duo made its debut a few months ago as Apple’s most anticipated release of the year. However, some of that excitement was dampened by screen issues attributed to a faulty hinge. The tech giant initially claimed that the problem only affected a small fraction of the devices, but now, it is seemingly prevalent […]\nThe post Apple Reportedly Grappling With Shortages Of iPhone Duo Parts, Including Screens appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/410795/apple-iphone-duo-parts-shortage/",
-          "publishedOn": "2026-12-03T03:17:11.000Z",
-          "wordCount": 13266,
-          "title": "Apple Reportedly Grappling With Shortages Of iPhone Duo Parts, Including Screens",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/10/apple-iphone-duo-hands-on_05.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=410780",
-          "author": "Heirul Kamel",
-          "description": "Fujifilm has officially unveiled its latest mirrorless camera, the X-T6, during its X Summit event in Paris yesterday. The successor to the X-T5 features a newly developed 40.2MP sensor and X-Processor 6 image-processing engine, alongside several improvements to autofocus, image quality and video recording. The new X-T6 retains the general appearance of its predecessor but […]\nThe post Fujifilm X-T6 Officially Launches; Starts From RM8,998 appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/410780/fujifilm-x-t6-officially-launches/",
-          "publishedOn": "2026-12-03T03:00:47.000Z",
-          "wordCount": 13639,
-          "title": "Fujifilm X-T6 Officially Launches; Starts From RM8,998",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/fujifilm-malaysia-x-t6-6.webp"
         }
       ]
     },
@@ -22435,6 +22513,36 @@
       "feedUrl": "https://www.darkreading.com/rss.xml",
       "siteUrl": "https://www.darkreading.com",
       "articles": [
+        {
+          "id": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+          "author": "Robert Lemos",
+          "description": "The G7 Working Group on Cybersecurity says attacks on small and midsize enterprises (SMEs) put supply chains and the great economy at risk.",
+          "link": "https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support",
+          "publishedOn": "2026-12-18T14:00:00.000Z",
+          "wordCount": null,
+          "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+          "author": "Nate Nelson",
+          "description": "The healthcare giant is juggling cyber incidents across two separate divisions, which affect millions.",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+          "publishedOn": "2026-12-17T22:35:32.000Z",
+          "wordCount": null,
+          "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+          "author": "Rob Wright, Alexander Culafi",
+          "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a major breach at HashiCorp and a new warning from Microsoft regarding AI safety.",
+          "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+          "publishedOn": "2026-12-17T21:30:07.000Z",
+          "wordCount": null,
+          "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+          "imageUrl": null
+        },
         {
           "id": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
           "author": "Nate Nelson",
@@ -22853,66 +22961,6 @@
           "publishedOn": "2026-12-04T14:14:58.000Z",
           "wordCount": null,
           "title": "Pressure Mounts for PQC Migration as AI Finds Cracks in Cryptographic Armor",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-          "author": "Robert Lemos",
-          "description": "Recent attacks on water and sewer systems are putting pressure on government officials to act, but desperately needed expertise and funding are likely to be slow to arrive.",
-          "link": "https://www.darkreading.com/ics-ot-security/water-utilities-face-expertise-funding-drought",
-          "publishedOn": "2026-12-03T22:51:31.000Z",
-          "wordCount": null,
-          "title": "Water Utilities Face Expertise, Funding Drought While Regulators Debate Fixes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-          "author": "Jai Vijayan",
-          "description": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-          "link": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-          "publishedOn": "2026-12-03T22:27:31.000Z",
-          "wordCount": null,
-          "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-          "author": "Agam Shah",
-          "description": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-          "link": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-          "publishedOn": "2026-12-03T21:47:22.000Z",
-          "wordCount": null,
-          "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-          "author": "Nate Nelson",
-          "description": "Long heralded as a good idea in theory, Britain will be the first to test whether banning ransom payments actually works.",
-          "link": "https://www.darkreading.com/cybersecurity-operations/uk-ban-ransom-payments-mandate-incident-reporting",
-          "publishedOn": "2026-12-03T21:23:04.000Z",
-          "wordCount": null,
-          "title": "UK to Ban Ransom Payments &amp; Mandate Incident Reporting",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-          "author": "Rob Wright",
-          "description": "In this video, Dark Reading editors discuss some of the news they didn't get a chance to cover, including a series of high-profile breaches against US government networks.",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/what-we-missed-1password-breached-via-github-account",
-          "publishedOn": "2026-12-03T20:50:06.000Z",
-          "wordCount": null,
-          "title": "What We Missed: 1Password Breached Via GitHub Account",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-          "author": "Nate Nelson",
-          "description": "Vague official statements and unconfirmed reports plunged the African country into confusion amid widespread attacks on financial services firms.",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/cyberattacks-ghanaian-bank-ai-swarms",
-          "publishedOn": "2026-12-03T09:00:00.000Z",
-          "wordCount": null,
-          "title": "Cyberattacks on Ghanaian Banks Spark Fears of 'AI Swarms'",
           "imageUrl": null
         }
       ]
