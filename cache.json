@@ -19294,6 +19294,182 @@
       "siteUrl": "https://thehackernews.com",
       "articles": [
         {
+          "id": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
+          "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+          "publishedOn": "2026-12-23T12:56:04.000Z",
+          "wordCount": null,
+          "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined.\n\nAmong them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires.\n\nThe fix is already in the stable kernels released",
+          "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+          "publishedOn": "2026-12-23T12:16:48.000Z",
+          "wordCount": null,
+          "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGvqn6S_IkpV5t-PU3-D4jnqFEr7rWpPTO4Mv-cmlQikqf6Gq2AMEZ1LMuwTBL4dhHlC7bU_I77tG0eBl-NeBdDFmtSgOdvcz8l0_2QKmSOiAFtSkrU3g9DWOWCeZITVbbTkiltmd8Do2nkZiUVel1Jw9F7a7hDc6nOoQixPDYaWp98LdP63euPhNNhVo/s1600/linux-kernel.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday.\n\nIt has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers.\n\nWhich systems the credentials unlocked, when the access began, and who was behind it remain",
+          "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+          "publishedOn": "2026-12-23T12:09:21.000Z",
+          "wordCount": null,
+          "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhwu9JBtJ4Zy24fZbnYtgzJjOPoUXvEjB72KAFKGaYOm2EtXFyxYXH2QJ39-_4wSjsFICl7NrRAJz0oXR8qBYc233EeXTOZmXL_lSxMEEl45LBqfCMMgcjXtX49OpUekrjff-_CNsD7Zq9gGhU2GdszlCVwSWYr-OwXlE9vRYDxRtBDU-P1mUsWbnLPpOQ/s1600/redis-hack.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send?\n\nAdd the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful",
+          "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+          "publishedOn": "2026-12-23T11:43:04.000Z",
+          "wordCount": null,
+          "title": "Why Helpdesk Verification Has to Work Both Ways",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEilWZ4CEAbwqWIDP9-nDiH-Bf7uYMVEDbdOIpWHH1GfcC6VasTpMEPuhhynQDUnYhr143eBoAVOx1fLm1ihUieqkQn8uycULOcIyDWNIcTSubJmuF05iiDadtn-uK7Ys7-syOD-eNxMUqPEAx6d9iPK1skxl70X6Ly5cei09Af_Fh2wXWzJP-RZakpPZcs/s1600/spe.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains.\n\nThis includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the Gulf's largest English-language newspapers and digital news outlets.\n\n\"Add the ten media brands reached by November's Optimizely supply-chain attack,",
+          "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+          "publishedOn": "2026-12-23T11:41:17.000Z",
+          "wordCount": null,
+          "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtjMgB804LMD9LuSIROkCFxhZGRnpEpfcoT_hcxV4OxoHV3TS3-VT3tzOBpNFTLuXN3Ae9eSnoBsf9FZinijGidlQIr7SvsdO8gGtXW2dZy-Id5pLRfzvODnt-jiRjFMuusfPQUR4fG_ey_H2jdGA2U3ueYpZWqbEhy6J79QMXSsFzTpsvRpJ4c5HcsCpr/s1600/news-iphone.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hired to investigate. The services that had issued those credentials still accepted them.\n\nThe attacker got into the cloud database service last week through a",
+          "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+          "publishedOn": "2026-12-23T10:00:46.000Z",
+          "wordCount": null,
+          "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9BYLKcoVpejTNfxdyqTT0AvgH-HdJC_5lS5ovRqLran5O-mUfHlcgdN47BL6fZ1wAGQKzg8ldHT2nmlQqpOQqlTxGGV4_PSlNa3At9Yhya2ZAQXUmF32snkseGbI02pJaA8z_3m7tVHbbkqnBy7QEUz3y6Nv8SX6omlPekafj8LdKeCuoV7fvOY-3Pps/s1600/scylladb.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday.\n\nThe upgrade pairs the existing encryption with newer methods designed to withstand future quantum computers. The risk it addresses is that chats recorded today could be decrypted years from now.\n\nThose chats are encrypted",
+          "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+          "publishedOn": "2026-12-23T08:21:46.000Z",
+          "wordCount": null,
+          "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi41Fie7giF0gQcCBsD6SHEX8JINQtaXBKyC_u3eSP5RnhttKzW4PXKJy21t3cFTjAaG-y9iXNksx6AM9fSodHXGYQPiWwVc14c63HxPfzRtOkNkivuDz-OQIMmpsND7_De2dTb5IYeyPfbIrCpmP_21EU-KZkawQsBiyf9A2Nm8-qmHe2caFs8ufwUtOc/s1600/whatsapp-post-quantum.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said.\n\nThat means replacing the stolen credentials alone can leave the attackers a way back in.\n\nThe company matched key IDs recorded in later successful sign-ins to client secrets that",
+          "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+          "publishedOn": "2026-12-23T08:06:55.000Z",
+          "wordCount": null,
+          "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVun_beq5IZAYU_P78Bku1Us-xrBv17HsAPif8v_BQN1rHLAUcpY-QJVrPYQv5zsHqbPN-bs0IDlSbyheKCHR1vdAHE3bQ-VpdMl6dIoynj-ozMPSsFGXw4J__l55GLTKtwRuFxbXnRukwSYm3OsJ8VeFcg0LN1sG1BYfzCAPXCNXTPkXLuGeu7eTBPZ0/s1600/ivanti-ms.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday.\n\nThe attacker got in late last week and moved through internal systems for 32 hours before being cut off.\n\nThe attacker also read or",
+          "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+          "publishedOn": "2026-12-22T17:42:41.000Z",
+          "wordCount": null,
+          "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYsnUafazldnm0KvACdYa1j1dkDtOmE7EguDRizQUmBKF4P2r0DjapJt5TB7rGNJuAjN-doRBrBfqETVXq-xqOHAX6A1oXjhYut83Veoa3IND-VVjbKM3SF7QJ2uFZVKwL-YjwgsQ6M1mnG11ydemCZUgDh0dPdv1TQRsaDpPEdsrD6yEhFAZStN5a-UM/s1600/www.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled.\n\nThe discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure",
+          "link": "https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html",
+          "publishedOn": "2026-12-22T17:31:20.000Z",
+          "wordCount": null,
+          "title": "New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghmN49fukzWREvUnvYyMl2mIPJu_3KO8z61cKYbhelW8_l4NX3aoeg-Q60WKj0I_BDVbY0NBewfi3HY7LfT6EVNp2tKn1tsONBPzEdg_LgY6SH03jWns_m_6NwZ89O-zFd9EMzWUHKVpDw4Y2VQa3kCKo5RnTjjWSvwkY6wsorN2IyYI7CC6eyUCXFlLlM/s1600/ms365-deamon.jpg"
+        },
+        {
+          "id": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+          "author": "info@thehackernews.com (The Hacker News)",
+          "description": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. \n\nAccording to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep, Socket, and StepSecurity, version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release",
+          "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+          "publishedOn": "2026-12-22T14:53:38.000Z",
+          "wordCount": null,
+          "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+          "itunes": {},
+          "enclosure": {
+            "length": "12216320",
+            "type": "image/jpeg",
+            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
+          },
+          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxNEFx_R0C6NrZVnE5WfG7yJeik4EietbMimnVF5W5cJpOsq_d8KizsxGVZeXy4U-8mKro52aEfVOE5RFtls_qh9vRQ6GO9CZswY44VOhyQup8Som50k3DnQT9ugaF1H5tCt9p_ZwjCGeVMAX0AQUlaFvmmT5Zp2Y5yf8TlXFux4Pr27qjhdfIQHQgENj5/s1600/python-code.jpg"
+        },
+        {
           "id": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
           "author": "info@thehackernews.com (The Hacker News)",
           "description": "Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium, its new frontier cybersecurity model.\n\nAnthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6, said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5.\n\n\"Like previous models, Opus 5.6 and Sonnet 5.6",
@@ -21164,150 +21340,6 @@
             "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
           },
           "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7px50tsNerWBUgmLDiw8AP4DtPWXFoeoYqtSe50GO7I7pmrlV5vC5NXyf63OLq4aXX1O9jjzV5hcTw-ID6L7xAfJRijOQAQfEscd0NUL8ZSaeu_Gl3CLS36kMQz21ju8ewE8DBy0-AyCiOjyTNyToPfiWX4AjtsIwEnnBZcHmQY3nh5EOhYnK3bvlG3U/s1600/claude-ai.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Cybersecurity researchers have disclosed details of an indirect prompt injection (IDPI) campaign spanning 531 domains that transmits Git repository data from a developer machine to a third-party domain.\n\nThe campaign \"tries to trick AI coding agents into pushing their codebases to a suspicious git server posing as a backup service. The injection is disguised as a 'backup skill' at /index.md, a",
-          "link": "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
-          "publishedOn": "2026-12-08T16:41:03.000Z",
-          "wordCount": null,
-          "title": "531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCHPbWck62xqySwK-NSOWj6j7zIi5qjyCerKsdjEii-itidDeglG9pe5vjOre_hru2D7QSp-s4uH-XA6MDkbtNrLxmIlddA90BAZD6-Mnd8Kts244yd1RL3eLaUCwdXS-NggSNlbTWZL2Pz15aJIvtsnbeMy_0Bz35Bh1X2SrgzJOQ_L_ItPja_dnz76dC/s1600/ai-git.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Fortra has taken the step of revoking all current Cobalt Strike license keys following what it described as an artificial intelligence (AI)-driven \"cybersecurity event.\"\n\nAlthough an investigation into the incident is ongoing, the company said it believes customer information or Cobalt Strike download packages were not impacted.\n\nLast week, Fortra said it took immediate precautionary measures,",
-          "link": "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
-          "publishedOn": "2026-12-08T13:31:48.000Z",
-          "wordCount": null,
-          "title": "Fortra Revokes All Current Cobalt Strike License Keys After Reported AI-Driven Cyberattack",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgMOr6jehw1pK_XX7qwVZsd0Vi2hEW5xCV26h0doz9OjyqmidNptrsqDGcIqsRJW2HK975kPdcg3YZFCwAzmZdkvDiOmBxKOeNZwoEBv5qcsrt31SYFeDjTfE803WHuTXUaVrOzDfvS6ChfjMBkTMe6UPL4Kp-Sv3r5_zMkyM42sy7VlXOGjjCLrVRryCcl/s1600/cobalt-popped.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Cloud infrastructure provider Latitude.sh has suspended customer access to its virtual machines and taken its management services offline while it investigates a security incident.\n\nThe company has told every customer to change root passwords, check SSH keys, rotate stored secrets and watch for suspicious activity as a precaution.\n\nIts Australian parent company, Megaport, halted trading in its",
-          "link": "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
-          "publishedOn": "2026-12-08T12:50:20.000Z",
-          "wordCount": null,
-          "title": "Cloud Infra Provider Latitude Shuts Down VMs, Urges Credential Rotation After Security Incident",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhxIb2rwtgJNTrplQp0QaLptCob1Vk8MERRKChZ-yHa2G38BwxWAZL26aJE1BJM1zhyphenhyphenTxDIA0WszCk9RvCpFBQgXiEhDYUVcNYruohulCiQzk8WSnE3FOF4X8_jhCaPAVz7nx2GvcoJPmLqRyy9nTRfwHU94a5ypRbpeqvKojB4Wugk1G-zTrRFqXul43I/s1600/latitude.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "TL;DR\n\n\n  AI agents did real operational work in 2026. They scanned applications, exploited weaknesses, and helped steal data. Human involvement varied across campaigns.\n  Several campaigns repurposed open-source pentesting tools built for defenders and pointed them at real organizations.\n  See what your web app exposes. Start your 30-day free trial →\n\nThe systems in these attacks were familiar:",
-          "link": "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-          "publishedOn": "2026-12-08T11:39:46.000Z",
-          "wordCount": null,
-          "title": "5 AI Attacks of 2026: What to Test on Your Website Now",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj44PVwDpzZWjmN3He-CqVpQWJtW9uRH5gNGb3J32uWnemhLnfUbXd_RJp9Aelg0Hfo7KjroWBugthsAP7SwvsXmoTNrW7lLxSdZ4P8YGu77iZR34WW9uRmSohDSdF_20TPLWpEidZ0WuibAcDit7owanhYhgiWiqo1zQTqEJojiYKOC0SPkF84cOCS_fc/s1600/ref-main.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "A nine-year-old flaw in the Linux kernel allows an unprivileged local user to take over a TCP port that another user's service is listening on, so new connections intended for that service reach the attacker instead.\n\nThe bug, tracked as CVE-2026-143532, was announced on the kernel's CVE list at the close of a two-week stretch, November 24 to December 7, in which the project issued more than",
-          "link": "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
-          "publishedOn": "2026-12-08T11:20:18.000Z",
-          "wordCount": null,
-          "title": "Linux Issues 2,300+ CVE Notices in 2 Weeks, Including 9-Year-Old TCP Port Hijacking Flaw",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjVqVJgk4g3whXXHUXKPbOAYRQwefjb214gFQjE329-GVf56BtLzVjjLpcT0mcQnxRXL12l2k6z9IrGRQKNVkVi0B3z8zq_xwyzWNWIbsh0zKkIxCWCr9COgZ83PlXZvFhYzLpu-R1iuSf-hcPNKsPYdZ4BAMFwrM5NocmiYv3lix_nQpsIUUWwQomxT7A/s1600/linux-tcp.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Google has previewed the next major iteration of Android, outlining changes for contactless payments and a Rust-based PNG codec in its Skia 2D graphics library.\n\nOne of the most significant upgrades coming to Android 18 is the introduction of protections against near-field communication (NFC) relay attacks, which are used to collect live card data and transmit it to cybercriminals in real-time",
-          "link": "https://thehackernews.com/2026/12/google-releases-android-18-beta-1-with.html",
-          "publishedOn": "2026-12-08T10:49:13.000Z",
-          "wordCount": null,
-          "title": "Google Releases Android 18 Beta 1 With NFC Relay Attack Protections and Rust PNG Codec",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6TBFctNA0gx_Jl0UVoCPbtTxIP9IjujFLFJpHNa6kjBpt6K2aLmPPA7JI1y8m2D4KkwmrzFezNOKNu0QacTcXLd0qwpLwwu5NwXc6VgvzI_8rQhMbPqNPF5ZtPKixb-wJ8f3eRmLo2tRsAlK7LRSHsKIcQW8_9DVBs0nbVaxSDVa3NFuoZAt-IQPiOWEh/s1600/android-18.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "HashiCorp has restricted new software releases and advised users to temporarily avoid automated upgrades of Terraform, Vault, and its other products.\n\nThe move follows an attack late last week in which the infrastructure software maker's own automation accounts were used to run credential-stealing code in its repositories, researchers found.\n\nSo far, \"we have not identified evidence that",
-          "link": "https://thehackernews.com/2026/12/hashicorp-urges-users-to-pause.html",
-          "publishedOn": "2026-12-08T08:48:17.000Z",
-          "wordCount": null,
-          "title": "HashiCorp Urges Users to Pause Automated Terraform and Vault Upgrades After CI Attack",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEimfTLr9hV2X7YqF1gNxzfb63YO0bKa8rn60R2Yzn_tzYAaxfMMu82-DHHi_qOKrzwfsodvGePX2kmDp7h_bZUkayYWSkulZStqwUc_tDnKbJ-SN_1nB8snsv7tpcvwuZEZA_V1hyUxURqfKwDQ0qAcWo2S92JyYweoRm-9X4EsFxgAxGLA02eelYsRT-w/s1600/hashicorp.jpg"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "Meta-owned WhatsApp has begun to roll out Scam Alert, an optional feature that warns users when they receive a message from someone that's likely a scam.\n\nScam Alert \"warns you when a message from someone you don't know might be a scam,\" WhatsApp said in a blog post. \"Scam Alert will pause the chat and give you more information, like where they're messaging you from, and any groups you have in",
-          "link": "https://thehackernews.com/2026/12/whatsapp-rolls-out-on-device-scam.html",
-          "publishedOn": "2026-12-08T07:44:42.000Z",
-          "wordCount": null,
-          "title": "WhatsApp Rolls Out On-Device Scam Detection With End-to-End Encryption Preserved",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgaYvApiNWZUFStiFnXfcnsLF_HMnfdj37RWGpN2GebqGyQS7zdMYAXCvs1Zgf3nP6Qz1i3JsW_1cCdormMFtLGC9r_oECQgC8KEi_dBeqHIuyuK6WL6AoYAUuxYvRpMKtHJxO67o-cFVooCgMK7Aowzhp0MBuNW9xIN0ghH3jsVT6mvWh5IZv_bM0KjpVm/s1600/whatsapp-scam.png"
-        },
-        {
-          "id": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-          "author": "info@thehackernews.com (The Hacker News)",
-          "description": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added a critical security flaw impacting Microsoft Exchange to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nThe vulnerability, tracked as CVE-2026-145693 (CVSS score: 9.3), has been described as a spoofing vulnerability impacting Exchange Server.\n\n\"Microsoft Exchange Server",
-          "link": "https://thehackernews.com/2026/12/cisa-warns-of-critical-microsoft.html",
-          "publishedOn": "2026-12-08T06:10:57.000Z",
-          "wordCount": null,
-          "title": "CISA Warns of Critical Microsoft Exchange Flaw Hackers Are Exploiting to Target Email Accounts",
-          "itunes": {},
-          "enclosure": {
-            "length": "12216320",
-            "type": "image/jpeg",
-            "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
-          },
-          "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjczKcOw_f18-h0YDeAKCTW4W4qU7zNAIQ0Fm4dX3P6bzMqGRecHaHdkksO3ddGK2HQNh6RojZqYYOGR4WqUKtzN4xPKhGwZaSbBMs0qZQaUj96ksGa6_SVsV9vDpYq73F6ry7DA-sHSKQTYwVoqNyeQsOXVJJECfc6WOxPESuuSmPWN9OAiJx37JvkuoUT/s1600/cisa-ex.jpg"
         }
       ]
     },
@@ -21316,6 +21348,106 @@
       "feedUrl": "https://www.lowyat.net/feed/",
       "siteUrl": "https://www.lowyat.net",
       "articles": [
+        {
+          "id": "https://www.lowyat.net/?p=412190",
+          "author": "Ian Chee",
+          "description": "Many banks in Malaysia are already facing service disruptions just as the Malaysian National Security Council (MKN) announced raising the National Cybersecurity Threat Level to Caution (Waspada). At the time, it looked as though Public Bank escaped the initial wave of issues, but the bank has since made an announcement that a few of its […]\nThe post Public Bank Temporarily Restricts Overseas Access To Online, Mobile Banking appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412190/public-bank-restricts-overseas-access/",
+          "publishedOn": "2026-12-23T14:11:48.000Z",
+          "wordCount": 13216,
+          "title": "Public Bank Temporarily Restricts Overseas Access To Online, Mobile Banking",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/Menara-Public-Bank.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412182",
+          "author": "John Law",
+          "description": "MSI is introducing a Cyborg 15 gaming laptop refresh ahead of CES 2027. However, unlike prior versions, this model will only ship out powered entirely by Intel’s Panther Lake architecture. The upcoming Cyborg 15 will ship out with the Core Ultra X7 358H, which is a 16-core CPU, comprising four P-Cores, eight E-Cores, and four […]\nThe post MSI Announces Intel-Only Cyborg 15 Gaming Laptop Ahead of CES 2027 appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412182/msi-announces-intel-only-cyborg-15-gaming-laptop-ahead-of-ces-2027/",
+          "publishedOn": "2026-12-23T10:14:40.000Z",
+          "wordCount": 13292,
+          "title": "MSI Announces Intel-Only Cyborg 15 Gaming Laptop Ahead of CES 2027",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/MSI-Cyborg-15-Intel-Panther-Lake-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412172",
+          "author": "Ian Chee",
+          "description": "It wasn’t that long ago when the REDMI Note 17 series of smartphones was announced, but that has seemingly not stopped the sequel from being launched. The REDMI Note 18 series consists of three members – the base, Pro, and Pro Max models. Despite being successor models, though, there seems to be very little that’s […]\nThe post REDMI Note 18 Series Now Official With Three Members In The Line appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412172/redmi-note-18-series-official/",
+          "publishedOn": "2026-12-23T09:43:14.000Z",
+          "wordCount": 13448,
+          "title": "REDMI Note 18 Series Now Official With Three Members In The Line",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/REDMI-Note-18-Pro-Max.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412166",
+          "author": "John Law",
+          "description": "The Xiaomi 18 Pro Max may have been out for a couple of months now, but as of today, the brand announced that the 16GB+1TB model is officially on sale in Malaysia. The price of it? RM7,999. Prior to this, fans and customers could only purchase the Xiaomi 18 Pro Max in one of two […]\nThe post Xiaomi 18 Pro Max 1TB Configuration Now Available In Malaysia appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412166/xiaomi-18-pro-max-1tb-configuration-now-available-in-malaysia/",
+          "publishedOn": "2026-12-23T09:08:26.000Z",
+          "wordCount": 13264,
+          "title": "Xiaomi 18 Pro Max 1TB Configuration Now Available In Malaysia",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/Xiaomi-18-Pro-Max-1TB-Now-Available-Malaysia-1-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412147",
+          "author": "Heirul Kamel",
+          "description": "Shopee Malaysia is rolling out its new ShopeePay Unlimited Card, a Mastercard prepaid card that lets users pay with their ShopeePay Wallet balance or available SPayLater credit. This effectively extends the platform’s Buy Now, Pay Later (BNPL) service beyond its own marketplace, allowing users to make payments at other merchants that accept Mastercard. The card […]\nThe post Shopee Malaysia Introduces ShopeePay Unlimited Card appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412147/shopee-shopeepay-unlimited-card/",
+          "publishedOn": "2026-12-23T08:02:57.000Z",
+          "wordCount": 13500,
+          "title": "Shopee Malaysia Introduces ShopeePay Unlimited Card",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/shopee-shopeepay-unlimited-card_03.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412149",
+          "author": "John Law",
+          "description": "Asus is announcing new ROG OLED gaming monitors ahead of CES 2027. These monitors will be part of its product lineup for next year and offer gamers more choices in sizes and performance levels. First up are the ROG Swift OLED PG32UCDN and Strix OLED XG32UCDMG. Both are 31.5-inch displays with Tandem RGB QD-OLED panels. […]\nThe post Asus Announces New ROG OLED Gaming Monitors Ahead Of CES 2027 appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412149/asus-announces-new-rog-oled-gaming-monitors-ahead-of-ces-2027/",
+          "publishedOn": "2026-12-23T07:49:47.000Z",
+          "wordCount": 13237,
+          "title": "Asus Announces New ROG OLED Gaming Monitors Ahead Of CES 2027",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/ASUS-ROG-OLED-CES-Gaming-Monitors-CES-2027-1-1240x498.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412141",
+          "author": "John Law",
+          "description": "Samsung has officially announced its next-generation Exynos 2700 SoC. The chipset was confirmed by the brand to be in development earlier this year, and went into mass production not long after. The Exynos 2700 is built using Samsung’s SF2P 2nm process, features two ARM C2-Ultra cores. Samsung claims that these cores deliver up to 19% […]\nThe post Samsung Exynos 2700 Chipset Officially Announced appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412141/samsung-exynos-2700-chipset-officially-announced/",
+          "publishedOn": "2026-12-23T04:40:34.000Z",
+          "wordCount": 13347,
+          "title": "Samsung Exynos 2700 Chipset Officially Announced",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/Samsung-Exynos-2700-SoC-1.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412130",
+          "author": "Ian Chee",
+          "description": "Prior leaks around the iPhone 18 pointed to it looking mostly similar to the iPhone 17, except with the camera module being slightly thicker. A leakster has claimed that there may be a little bit more to it than that. More specifically, Apple may drop the sculpted glass back in favour of a simpler thin […]\nThe post Leakster: iPhone 18 To Drop Sculpted Rear Glass As Cost-Cutting Measure appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412130/iphone-18-drop-sculpted-rear-glass-cost/",
+          "publishedOn": "2026-12-23T03:13:50.000Z",
+          "wordCount": 13268,
+          "title": "Leakster: iPhone 18 To Drop Sculpted Rear Glass As Cost-Cutting Measure",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/iPhone-17-w-iPhone-18-dummy.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412132",
+          "author": "Heirul Kamel",
+          "description": "Bank Islam has announced that account transfers and JomPAY services on its BIMB Mobile app have been restored. However, the bank also revealed that operating hours via its mobile application has been restricted as an additional security precaution. Effective today on 23 December 2026, the BIMB Mobile is available daily from 6am to midnight, with […]\nThe post Bank Islam Restores Transfers And JomPAY, Limits App Usage Hours Starting Today appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412132/bank-islam-transfers-jompay-app-limit/",
+          "publishedOn": "2026-12-23T03:12:21.000Z",
+          "wordCount": 13303,
+          "title": "Bank Islam Restores Transfers And JomPAY, Limits App Usage Hours Starting Today",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2024/12/Bank-Islam-BIMB-app_03.webp"
+        },
+        {
+          "id": "https://www.lowyat.net/?p=412126",
+          "author": "Heirul Kamel",
+          "description": "RTS Operations Pte Ltd (RTSO) has officially announced the local and Singaporean pricing for the upcoming Johor Bahru-Singapore Rapid Transit System (RTS) Link. According to the operator, fares are charged in the local currency of the country of departure, meaning that commuters travelling southbound from Bukit Chagar in Johor Bahru to Woodlands North in Singapore […]\nThe post RTS Link Fares Set At RM9 From JB, SG$9 From Singapore appeared first on Lowyat.NET.",
+          "link": "https://www.lowyat.net/2026/412126/rts-link-fares-rm9-bb-sgd9-singapore/",
+          "publishedOn": "2026-12-23T01:42:00.000Z",
+          "wordCount": 13418,
+          "title": "RTS Link Fares Set At RM9 From JB, SG$9 From Singapore",
+          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/10/icqc-johor-bahru-rts-link2.webp"
+        },
         {
           "id": "https://www.lowyat.net/?p=412123",
           "author": "Ian Chee",
@@ -22385,106 +22517,6 @@
           "wordCount": 13410,
           "title": "Nothing Ear (note) Officially Debuts With Built-In Recording Features",
           "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/nothing-ear-note-launch-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411224",
-          "author": "John Law",
-          "description": "A Redditor who owns a Synology DiskStation recently shared a near-horror story about how their NAS nearly got hijacked by hackers. Worst, the incident occurred just a day after the company had rolled out a fix just a day prior. The vulnerability in question,  CVE-2026-120382, would have effectively allowed the threat actors to connect to […]\nThe post Synology DiskStation Owner Narrowly Prevents Hack By Yanking Out Network Cables appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411224/synology-diskstation-owner-narrowly-prevents-hack-by-yanking-out-network-cables/",
-          "publishedOn": "2026-12-09T03:39:38.000Z",
-          "wordCount": 13377,
-          "title": "Synology DiskStation Owner Narrowly Prevents Hack By Yanking Out Network Cables",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2025/08/Synology-DiskStation-DS925-7-1024x683.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411216",
-          "author": "Nurul Kamil",
-          "description": "Reddit is joining the growing list of online platforms implementing age-based restrictions. In a recent announcement, the company disclosed that it is expanding its safeguards for teen users globally. As per the announcement, accounts believed to be owned by users aged between 13 and 17 will be placed in a protective state by default. These […]\nThe post Reddit Rolls Out Age Checks Globally; Restricts Teens’ Access To Mature Content appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411216/reddit-age-checks-global/",
-          "publishedOn": "2026-12-09T03:19:40.000Z",
-          "wordCount": 13374,
-          "title": "Reddit Rolls Out Age Checks Globally; Restricts Teens’ Access To Mature Content",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/reddit-age-verification-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411209",
-          "author": "Ian Chee",
-          "description": "Apple first introduced its Dynamic Island to the world via the iPhone 14 Pro as a way to make the notch for the front-facing camera more practical and less of an eyesore. Many an Android phone maker has since adopted the tech to various degrees, with the exception of the single largest Android phone brand, […]\nThe post Leakster Shows Off Samsung’s Take On Dynamic Island appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411209/leakster-shows-samsung-dynamic-island/",
-          "publishedOn": "2026-12-08T09:28:12.000Z",
-          "wordCount": 13328,
-          "title": "Leakster Shows Off Samsung’s Take On Dynamic Island",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/Samsung-One-UI-9.5-beta-dynamic-island.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411198",
-          "author": "John Law",
-          "description": "The IQOO 16 Series officially launched in Malaysia, bringing with it two devices. These models are the 16 and 16s. Sitting on the pedestal is the IQOO 16. The phone is a bit of a surprise, given the chipset that powers it. To date, it is the second phone we’ve seen this year to be […]\nThe post IQOO 16 Series Launches In Malaysia; Retails From RM3,099 appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411198/iqoo-16-series-launches-in-malaysia-retails-from-rm3099/",
-          "publishedOn": "2026-12-08T08:28:59.000Z",
-          "wordCount": 13304,
-          "title": "IQOO 16 Series Launches In Malaysia; Retails From RM3,099",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/IQOO-16-Series-Launch-2-1240x930.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411186",
-          "author": "Heirul Kamel",
-          "description": "ASUS Malaysia has announced the local availability of its 2026 TUF Gaming 16 laptop, with prices starting at RM7,499. It is equipped with up to an Intel Core i7-14650HX processor and an NVIDIA GeForce RTX 5070 Laptop GPU, alongside a 16-inch display. The laptop also comes with a 16-inch FHD+ IPS-level display with a 1920 […]\nThe post ASUS TUF Gaming 16 (2026) Arrives In Malaysia appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411186/asus-tuf-gaming-16-2026-malaysia/",
-          "publishedOn": "2026-12-08T07:55:33.000Z",
-          "wordCount": 13304,
-          "title": "ASUS TUF Gaming 16 (2026) Arrives In Malaysia",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/asus-tuf-gaming-16-2026-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411165",
-          "author": "Ian Chee",
-          "description": "Back in October, the Works Minister Alexander Nanta Linggi said that the Multi-Lane Free Flow (MLFF) toll collection system should be able to identify toll-evading motorists. More recently, Deputy Works Minister Ahmad Maslan said that the ministry is preparing to draft a bill that will make it so that toll evaders will face arrest and […]\nThe post Toll Evaders To Face Arrest, Legal Action Following MLFF Implementation appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411165/toll-evaders-arrest-legal-action-mlff/",
-          "publishedOn": "2026-12-08T06:25:08.000Z",
-          "wordCount": 13228,
-          "title": "Toll Evaders To Face Arrest, Legal Action Following MLFF Implementation",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2025/08/PLUS-Malaysia-to-pilot-ANPR-toll-October-2025-3.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411168",
-          "author": "Nurul Kamil",
-          "description": "Aside from preparing the newest iteration of its Galaxy S flagship smartphone series, Samsung is working on its midrange Galaxy A lineup. The Galaxy A58 and the Galaxy A38 should be the next in line, and they have already been the star of a few leaks. This time, the former’s design has been revealed in […]\nThe post Samsung Galaxy A58 Design Leaked; Features Thicker Frame appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411168/samsung-galaxy-a58-leak/",
-          "publishedOn": "2026-12-08T05:46:10.000Z",
-          "wordCount": 6918,
-          "title": "Samsung Galaxy A58 Design Leaked; Features Thicker Frame",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/samsung-galaxy-a58-leak-1.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411166",
-          "author": "Heirul Kamel",
-          "description": "The government is studying the introduction of standardised battery health assessments for used electric vehicles (EVs) in Malaysia, as part of efforts to protect their resale values and maintain consumer confidence. Investment, Trade and Industry (MITI) minister Datuk Seri Johari Abdul Ghani said the proposed framework would cover technical requirements, assessment standards and cost controls. […]\nThe post Govt Studying Standardised Battery Health Checks For Used EVs appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411166/govt-battery-health-checks-used-evs/",
-          "publishedOn": "2026-12-08T05:04:39.000Z",
-          "wordCount": 13303,
-          "title": "Govt Studying Standardised Battery Health Checks For Used EVs",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2025/09/Stellantis-IBIS04.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411147",
-          "author": "Ian Chee",
-          "description": "Sony has announced the launch of three premium Walkman models, which are the NW-WM1ZM3, NW-WM1AM3, and NW-ZX900. Of the three, the first two are notable as being refreshes of models that launched over four years ago. They were also pretty much the top-of-the-line models of their time, so it’s probably safe to expect their successors […]\nThe post Sony Updates Premium Walkman Lineup With NW-WM1ZM3, NW-WM1AM3, NW-ZX900 appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411147/sony-updates-premium-walkman-lineup/",
-          "publishedOn": "2026-12-08T04:25:29.000Z",
-          "wordCount": 13273,
-          "title": "Sony Updates Premium Walkman Lineup With NW-WM1ZM3, NW-WM1AM3, NW-ZX900",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/Sony-Walkman-refresh-2026.webp"
-        },
-        {
-          "id": "https://www.lowyat.net/?p=411145",
-          "author": "Nurul Kamil",
-          "description": "The Huawei Watch D3 made its debut on the global stage back in September. Now, following this initial announcement, the wearable is making its way to the local market. The company has confirmed that it will release the smartwatch here soon—next week, in fact. To be more specific, the official unveiling is scheduled for Tuesday, […]\nThe post Huawei Watch D3 Launching In Malaysia Next Week With 24/7 Blood Pressure Monitoring appeared first on Lowyat.NET.",
-          "link": "https://www.lowyat.net/2026/411145/huawei-watch-d3-launching-in-malaysia/",
-          "publishedOn": "2026-12-08T04:14:29.000Z",
-          "wordCount": 13317,
-          "title": "Huawei Watch D3 Launching In Malaysia Next Week With 24/7 Blood Pressure Monitoring",
-          "imageUrl": "https://www.lowyat.net/wp-content/uploads/2026/12/huawei-watch-d3-1.webp"
         }
       ]
     },
@@ -22493,6 +22525,36 @@
       "feedUrl": "https://www.darkreading.com/rss.xml",
       "siteUrl": "https://www.darkreading.com",
       "articles": [
+        {
+          "id": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+          "author": "Becky Bracken",
+          "description": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+          "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+          "publishedOn": "2026-12-22T22:27:55.000Z",
+          "wordCount": null,
+          "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+          "author": "Todd Thiemann",
+          "description": "Agentic AI adoption, IGA mid-market expansion, SOC-identity team collaboration, and identity platform consolidation — my identity security predictions for the New Year.",
+          "link": "https://www.darkreading.com/identity-access-management-security/identity-security-2027-four-predictions-and-recommendations",
+          "publishedOn": "2026-12-22T21:30:16.000Z",
+          "wordCount": null,
+          "title": "Identity Security 2027: Four Predictions and Recommendations",
+          "imageUrl": null
+        },
+        {
+          "id": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+          "author": "Alexander Culafi",
+          "description": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+          "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+          "publishedOn": "2026-12-22T19:22:06.000Z",
+          "wordCount": null,
+          "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+          "imageUrl": null
+        },
         {
           "id": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
           "author": "Arielle Waldman",
@@ -22911,66 +22973,6 @@
           "publishedOn": "2026-12-09T15:41:45.000Z",
           "wordCount": null,
           "title": "Linux Bug Enables Sandbox Escape in Claude Cowork",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-          "author": "Robert Lemos",
-          "description": "Threat actors hit three Asian financial centers within days, prompting regulators to urge banks and consumers to shore up security.",
-          "link": "https://www.darkreading.com/cyberattacks-data-breaches/south-korea-singapore-hong-kong-scramble-financial-breaches",
-          "publishedOn": "2026-12-09T02:00:00.000Z",
-          "wordCount": null,
-          "title": "South Korea, Singapore, Hong Kong Scramble Following Financial Breaches",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-          "author": "Jai Vijayan",
-          "description": "December's release included patches for two zero-days under active exploitation and a critical .NET flaw dubbed \"NemesIIS.\"",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/microsoft-2026-1300-patch-tuesday-fixes",
-          "publishedOn": "2026-12-08T22:35:06.000Z",
-          "wordCount": null,
-          "title": "Microsoft Closes 2026 With 1,300+ Patch Tuesday Fixes",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-          "author": "Rob Wright",
-          "description": "Researchers found more than 100 vulnerabilities in widely used MCP servers, which can give threat actors the ability to manipulate AI systems and infiltrate corporate networks.",
-          "link": "https://www.darkreading.com/vulnerabilities-threats/insecure-vibe-coded-mcp-servers-jeopardizing-ai-ecosystem",
-          "publishedOn": "2026-12-08T21:38:32.000Z",
-          "wordCount": null,
-          "title": "Insecure, Vibe-Coded MCP Servers Are Jeopardizing the AI Ecosystem",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-          "author": "Alexander Culafi",
-          "description": "A sprawling Mops Stealer campaign spent months building up fake GitHub activity before unleashing more than 3,500 malicious repositories in less than a day.",
-          "link": "https://www.darkreading.com/application-security/github-infostealer-campaign-faked-legitimacy-months",
-          "publishedOn": "2026-12-08T21:19:05.000Z",
-          "wordCount": null,
-          "title": "Massive GitHub Infostealer Campaign Faked Legitimacy for Months",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-          "author": "Becky Bracken, Arielle Waldman",
-          "description": "Amid mounting outages and increased downtime, cybersecurity professionals weigh in on how security operations teams can keep pace with the velocity of this new normal.",
-          "link": "https://www.darkreading.com/cybersecurity-operations/lessons-outlook-outage-remediate-fast",
-          "publishedOn": "2026-12-08T18:37:33.000Z",
-          "wordCount": null,
-          "title": "Ready, Set, Remediate! Lessons From the Outlook Outage &amp; Beyond",
-          "imageUrl": null
-        },
-        {
-          "id": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-          "author": "Elizabeth Montalbano",
-          "description": "The decade-old botnet accounted for 92.9% of unique payloads against edge devices in a recent 12-month period, demonstrating fundamental weaknesses in the ecosystem.",
-          "link": "https://www.darkreading.com/ics-ot-security/mirais-iot-ot-threat-dominance-security-gaps",
-          "publishedOn": "2026-12-08T15:35:21.000Z",
-          "wordCount": null,
-          "title": "Mirai's IoT/OT Threat Dominance Exposes Persistent Security Gaps",
           "imageUrl": null
         }
       ]
